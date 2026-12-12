@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varsovia Society</title>
+<meta name="claude:search" content="Strona warszawskiej społeczności kobiet Varsovia Society z zakładkami: główna, eventy, o mnie, sklep (wkrótce), regulamin i polityka prywatności. Można poznać formaty spotkań, zobaczyć ostatnie wydarzenia, przejść do zapisów w kalendarzu i przełączyć jasny lub ciemny motyw. Błękitne tło, maślane kwiaty i obracający się znaczek z nazwą, w stylu plakatu.">
+<meta name="description" content="Varsovia Society to warszawska społeczność kobiet: kluby książki i rozmów, wieczory kreatywne, kolacje i spacery. Ponad 90 spotkań za nami.">
+<meta name="theme-color" content="#7AA2D2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%237AA2D2'/%3E%3Cg fill='%23FAF8B4'%3E%3Ccircle cx='50' cy='29' r='17'/%3E%3Ccircle cx='70' cy='43.5' r='17'/%3E%3Ccircle cx='62.3' cy='67' r='17'/%3E%3Ccircle cx='37.7' cy='67' r='17'/%3E%3Ccircle cx='30' cy='43.5' r='17'/%3E%3C/g%3E%3Ccircle cx='50' cy='50' r='7' fill='%237AA2D2'/%3E%3C/svg%3E">
+<script>(function(){var r=document.documentElement;if(/(^|\.)varsoviasociety\.com$|github\.io$/.test(location.hostname))r.classList.add("prod");try{var t=localStorage.getItem("vs-theme");r.dataset.theme=(t==="dark"||t==="light")?t:"light"}catch(e){r.dataset.theme="light"}})()</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#7AA2D2,#121c34);--deep:light-dark(#6690C4,#1b2b4f);--butter:#FAF8B4;--navy:#1C2A4F;--ink:light-dark(#1C2A4F,#F4F1CF);--soft:light-dark(#2b3b66,#c6cce2);--btn:light-dark(#1C2A4F,#FAF8B4);--btnink:light-dark(#FAF8B4,#1C2A4F);--fl:light-dark(#FAF8B4,#283c68);--paper:light-dark(#FDFCE8,#18264a);--line:light-dark(rgba(28,42,79,.16),rgba(244,241,207,.16))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:96px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;font-stretch:88%;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.4rem,5.4vw,3.4rem)}h2{font-size:clamp(2rem,4vw,2.9rem)}h3{font-size:1.3rem;letter-spacing:-.01em}
+p{margin:0;max-width:62ch}a{color:inherit}img{max-width:100%}
+.band{position:relative;padding:clamp(44px,7vw,96px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto;position:relative}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 24px;border-radius:999px;font-weight:700;text-decoration:none;background:var(--btn);color:var(--btnink);border:2px solid var(--btn);text-align:center}
+.btn.alt{background:transparent;color:var(--ink);border-color:currentColor}.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.note{display:block;font-size:.85rem;color:var(--soft);margin-top:16px}.scroll{overflow-x:auto}
+.prod .note,.prod .draft{display:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-offset:3px;box-shadow:0 0 0 6px var(--navy)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="fl" viewBox="0 0 100 100">
+    <g fill="currentColor"><circle cx="50" cy="27" r="20"/><circle cx="71.9" cy="42.9" r="20"/><circle cx="63.5" cy="68.6" r="20"/><circle cx="36.5" cy="68.6" r="20"/><circle cx="28.1" cy="42.9" r="20"/></g>
+    <circle cx="50" cy="50" r="8.5" style="fill:var(--hole,#7AA2D2)"/>
+  </symbol>
+</svg>
+
+<!-- ===== nagłówek ===== -->
+<style>
+.top{position:sticky;top:0;z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;padding:12px max(5vw,16px);background:var(--bg);border-bottom:2px solid var(--line)}
+.mark{display:inline-flex;flex-direction:column;align-items:center;text-decoration:none;color:var(--butter);--hole:var(--bg);line-height:1}
+.mark .word{display:inline-flex;align-items:center;font-weight:800;font-size:1.55rem;letter-spacing:.02em}
+.mark .word svg{width:.86em;height:.86em;margin:0 .03em}
+.mark .sub{font-weight:800;font-size:.55rem;letter-spacing:.3em;margin-top:4px;padding-left:.3em}
+.tabs{display:flex;gap:4px;margin-left:auto}
+.tabs a{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 16px;border-radius:999px;text-decoration:none;font-weight:700}
+.tabs a:hover{background:var(--line)}
+.tabs a[aria-current=page]{background:var(--btn);color:var(--btnink)}
+.soon{font-size:.72rem;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--butter);color:var(--navy)}
+.top .cta{min-height:44px;padding:8px 20px}
+.mode{flex:none;display:grid;place-items:center;width:44px;height:44px;padding:0;border-radius:50%;border:2px solid currentColor;background:transparent;color:var(--ink);cursor:pointer}
+.mode svg{width:22px;height:22px}.mode .sun{display:none}
+:root[data-theme=dark] .mode .sun{display:block}:root[data-theme=dark] .mode .moon{display:none}
+@media (max-width:820px){.tabs{order:3;width:100%;margin:0 calc(-1*max(5vw,16px));padding:0 max(5vw,16px);width:calc(100% + 2*max(5vw,16px))}.mode{margin-left:auto}}
+</style>
+<header class="top">
+  <a class="mark" href="#glowna" aria-label="Varsovia Society, strona główna">
+    <span class="word">VARS<svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>VIA</span>
+    <span class="sub">SOCIETY</span>
+  </a>
+  <nav class="tabs scroll" aria-label="Zakładki strony">
+    <a href="#glowna" data-v="glowna">Główna</a>
+    <a href="#eventy" data-v="eventy">Eventy</a>
+    <a href="#o-mnie" data-v="o-mnie">O mnie</a>
+    <a href="#sklep" data-v="sklep">Sklep <span class="soon">wkrótce</span></a>
+  </nav>
+  <button class="mode" id="mode" type="button" aria-label="Włącz ciemny motyw">
+    <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.4 14.6A8.5 8.5 0 0 1 9.4 3.6a.6.6 0 0 0-.8-.7A9.5 9.5 0 1 0 21.1 15.4a.6.6 0 0 0-.7-.8Z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></g></svg>
+  </button>
+  <a class="btn cta" href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Zapisz się</a>
+</header>
+
+<main>
+
+<!-- ===================== GŁÓWNA ===================== -->
+<section data-view="glowna">
+
+<style>
+.hero{overflow:hidden;padding-top:clamp(36px,6vw,80px)}
+.bloom{position:absolute;color:var(--fl);--hole:var(--bg);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,64px);align-items:center}
+.lead{font-size:1.15rem;margin-top:22px;color:var(--ink)}
+.badge{width:min(440px,100%);margin:0 auto;display:block}
+.badge svg{display:block;width:100%;height:auto;overflow:visible}
+.ring{transform-box:view-box;transform-origin:150px 150px;animation:spin 48s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ring text{font-family:inherit;font-weight:800;font-size:26px;fill:var(--ink)}
+.bud{color:var(--butter);--hole:var(--navy)}
+@media (max-width:820px){.hero-grid{grid-template-columns:minmax(0,1fr)}.badge{width:min(300px,78%)}.hero-art{order:-1}}
+</style>
+<div class="band hero">
+  <svg class="bloom" style="width:340px;right:-120px;top:-120px;transform:rotate(14deg)" viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>
+  <svg class="bloom" style="width:120px;left:-40px;bottom:40px;transform:rotate(-18deg)" viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>
+  <svg class="bloom" style="width:70px;left:46%;top:24px;transform:rotate(30deg)" viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Warszawska społeczność kobiet, które chcą się poznać</h1>
+      <p class="lead">Organizujemy kameralne spotkania: kluby książki i rozmów, wieczory kreatywne, kolacje i spacery po mieście. Możesz przyjść z przyjaciółką, siostrą albo zupełnie sama.</p>
+      <div class="row">
+        <a class="btn" href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Zapisz się na spotkanie</a>
+        <a class="btn alt" href="#eventy">Zobacz eventy</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="badge" role="img" aria-label="Varsovia Society, społeczność kobiet">
+        <svg viewBox="0 0 300 300" aria-hidden="true">
+          <defs><path id="ringpath" d="M32,150 a118,118 0 1,1 236,0 a118,118 0 1,1 -236,0"/></defs>
+          <g class="ring">
+            <text><textPath href="#ringpath" startOffset="0" textLength="300" lengthAdjust="spacing">Varsovia Society</textPath></text>
+            <text><textPath href="#ringpath" startOffset="370.7" textLength="300" lengthAdjust="spacing">Społeczność kobiet</textPath></text>
+            <use href="#fl" x="253" y="105" width="20" height="20" style="color:var(--ink);--hole:var(--bg)"/>
+            <use href="#fl" x="27" y="175" width="20" height="20" style="color:var(--ink);--hole:var(--bg)"/>
+          </g>
+          <use class="bud" href="#fl" x="60" y="60" width="180" height="180"/>
+          <circle cx="150" cy="150" r="30" fill="#1C2A4F"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+.facts{background:var(--butter);color:var(--navy)}
+.facts .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,5vw,72px);align-items:center}
+.big{display:block;font-weight:800;font-stretch:75%;font-size:clamp(4rem,10vw,6.5rem);line-height:.85;letter-spacing:-.04em}
+.facts p{font-weight:600;margin-top:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{padding:8px 14px;border-radius:999px;background:var(--navy);color:var(--butter);font-weight:700;font-size:.95rem}
+@media (max-width:820px){.facts .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="band facts">
+  <div class="wrap">
+    <div><span class="big">90+</span><p>spotkań za nami</p></div>
+    <div class="chips" aria-label="Formaty spotkań">
+      <span>Slow Friending</span><span>Book Club</span><span>Craft Girls Club</span><span>Psychological Discussion Club</span><span>English Discussion Club</span><span>Wines &amp; Friends</span><span>Kolacje i spacery</span>
+    </div>
+  </div>
+</div>
+
+<style>
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,48px);margin-top:40px}
+.cols svg{width:44px;height:44px;color:var(--butter);--hole:var(--navy);margin-bottom:14px}
+.cols p{margin-top:10px}
+@media (max-width:820px){.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="band">
+  <div class="wrap">
+    <h2>Czym jest Varsovia</h2>
+    <div class="cols">
+      <div><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Kameralne grupy</h3><p>Spotykamy się w małym gronie, żeby każda miała szansę porozmawiać, a nie tylko posłuchać.</p></div>
+      <div><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Bez presji</h3><p>Nie musisz nikogo znać ani nikogo namawiać. Na miejscu poznasz inne dziewczyny, które też mają ochotę na dobry wieczór.</p></div>
+      <div><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Różne formaty</h3><p>Książki, psychologia, rękodzieło, angielski, wino, kolacje i spacery. Wybierasz to, co lubisz.</p></div>
+    </div>
+  </div>
+</div>
+
+<style>
+.steps{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
+.steps li{counter-increment:s;background:var(--butter);color:var(--navy);border-radius:22px;padding:24px}
+.steps li:nth-child(2){transform:rotate(-1.2deg)}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--navy);color:var(--butter);font-weight:800;font-size:1.1rem;margin-bottom:16px}
+.steps p{margin-top:8px}
+@media (max-width:820px){.steps{grid-template-columns:minmax(0,1fr)}.steps li:nth-child(2){transform:none}}
+</style>
+<div class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Jak to działa</h2>
+    <ol class="steps">
+      <li><h3>Wybierz spotkanie</h3><p>Wszystkie terminy są w kalendarzu Varsovii.</p></li>
+      <li><h3>Zapisz się</h3><p>Zapisy prowadzimy przez Lumę, a wkrótce także tutaj. Potwierdzenie dostaniesz mailem.</p></li>
+      <li><h3>Przyjdź</h3><p>Sama albo z przyjaciółką. Resztą zajmiemy się my.</p></li>
+    </ol>
+  </div>
+</div>
+
+<style>
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.ph{position:relative;margin:0;aspect-ratio:4/5;border-radius:22px;overflow:hidden;display:flex;align-items:flex-end;background:linear-gradient(160deg,var(--deep),light-dark(#4f77ad,#14213f));color:var(--butter);--hole:light-dark(#5a82b8,#18264a)}
+.ph svg{position:absolute;width:90%;right:-22%;top:-14%}
+.ph:nth-child(2n) svg{left:-25%;right:auto;top:auto;bottom:18%;width:70%}
+.ph figcaption{position:relative;margin:14px;padding:6px 14px;border-radius:999px;background:var(--butter);color:var(--navy);font-weight:700;font-size:.95rem}
+.gal .ph:nth-child(1){aspect-ratio:auto;grid-row:span 2}
+@media (max-width:820px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.gal .ph:nth-child(1){grid-row:auto;aspect-ratio:4/5}}
+</style>
+<div class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Z naszych spotkań</h2>
+    <div class="gal">
+      <figure class="ph"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><figcaption>Psychological Discussion Club</figcaption></figure>
+      <figure class="ph"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><figcaption>Slow Friending</figcaption></figure>
+      <figure class="ph"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><figcaption>Craft Girls Club</figcaption></figure>
+      <figure class="ph"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><figcaption>Book Club</figcaption></figure>
+      <figure class="ph"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><figcaption>Wines &amp; Friends</figcaption></figure>
+    </div>
+    <small class="note">Miejsca na zdjęcia: podmienimy je na Wasze zdjęcia ze spotkań.</small>
+  </div>
+</div>
+
+<style>
+.dark{background:#1C2A4F;color:#F4F1CF}
+.dark .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center}
+.dark h2{color:var(--butter)}.dark p{margin-top:18px;font-size:1.1rem}
+.dark .btn{background:var(--butter);color:var(--navy);border-color:var(--butter)}
+.dark .flw{color:#2c3f6b;--hole:#1C2A4F;width:min(260px,60%);justify-self:center}
+@media (max-width:820px){.dark .wrap{grid-template-columns:minmax(0,1fr)}.dark .flw{display:none}}
+</style>
+<div class="band dark">
+  <div class="wrap">
+    <div>
+      <h2>Mniej samotności w dużym mieście</h2>
+      <p>W Warszawie łatwo być wśród ludzi i jednocześnie czuć się samą. Varsovia jest po to, żeby to zmieniać: spotkanie po spotkaniu, w grupie, do której chce się wracać.</p>
+      <div class="row"><a class="btn" href="#o-mnie">Dlaczego to dla mnie ważne</a></div>
+    </div>
+    <svg class="flw" viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>
+  </div>
+</div>
+
+<style>
+.final{text-align:center;overflow:hidden}
+.final h2{max-width:20ch;margin:0 auto}.final p{margin:16px auto 0}.final .row{justify-content:center}
+</style>
+<div class="band final">
+  <svg class="bloom" style="width:220px;left:-70px;top:-60px" viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>
+  <svg class="bloom" style="width:160px;right:-50px;bottom:-50px;transform:rotate(25deg)" viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>
+  <div class="wrap">
+    <h2>Najbliższe spotkania czekają w kalendarzu</h2>
+    <p>Zajrzyj, wybierz coś dla siebie i do zobaczenia przy stole.</p>
+    <div class="row">
+      <a class="btn" href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Zobacz kalendarz</a>
+      <a class="btn alt" href="https://www.instagram.com/varsoviasociety/">Obserwuj na Instagramie</a>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ===================== EVENTY ===================== -->
+<section data-view="eventy" hidden>
+<style>
+.pagehead{padding-bottom:0}
+.pagehead p{font-size:1.12rem;margin-top:18px}
+.luma{margin-top:32px;border-radius:22px;overflow:hidden;background:var(--paper);min-height:420px;display:grid}
+.luma iframe{width:100%;height:560px;border:0;display:block}
+.luma .stub{display:grid;place-items:center;text-align:center;padding:40px 24px;gap:14px;color:var(--ink)}
+.luma .stub svg{width:64px;color:light-dark(#7AA2D2,#FAF8B4);--hole:var(--paper)}
+.direct{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;margin-top:16px;padding:20px 24px;border-radius:22px;background:var(--butter);color:var(--navy)}
+.direct strong{display:block;font-size:1.1rem}
+.direct .soon{background:var(--navy);color:var(--butter);font-size:.85rem;padding:6px 12px}
+</style>
+<div class="band pagehead">
+  <div class="wrap">
+    <h1>Eventy</h1>
+    <p>Tu znajdziesz nasze formaty, najbliższe terminy i spotkania, które już się odbyły. Zapisy prowadzimy na razie przez Lumę.</p>
+    <div class="luma" id="luma">
+      <div class="stub">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>
+        <h3>Najbliższe spotkania z kalendarza Luma</h3>
+        <p>Na varsoviasociety.com w tym miejscu wyświetli się kalendarz z Lumy, z terminami i zapisami.</p>
+        <a class="btn" href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Otwórz kalendarz na Lumie</a>
+      </div>
+    </div>
+    <div class="direct">
+      <span class="soon">wkrótce</span>
+      <div><strong>Zapisy bez pośrednika</strong>Wybierzesz termin, zapłacisz i dostaniesz potwierdzenie bezpośrednio na tej stronie.</div>
+    </div>
+  </div>
+</div>
+
+<style>
+.formats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.fmt{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:10px;padding:24px;border-radius:22px;background:var(--butter);color:var(--navy)}
+.fmt svg{position:absolute;width:70px;right:-14px;top:-14px;color:#7AA2D2;--hole:var(--butter)}
+.fmt h3{padding-right:40px}
+.fmt a{margin-top:auto;font-weight:700;text-underline-offset:4px;min-height:44px;display:inline-flex;align-items:center}
+@media (max-width:900px){.formats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.formats{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="band">
+  <div class="wrap">
+    <h2>Nasze formaty</h2>
+    <div class="formats">
+      <article class="fmt"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Slow Friending</h3><p>Poznawanie nowych osób bez pośpiechu, w małych grupach. Dobry start, jeśli przychodzisz do Varsovii pierwszy raz.</p><a href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Terminy i zapisy</a></article>
+      <article class="fmt"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Psychological Discussion Club</h3><p>Rozmowy o emocjach i codzienności, np. o tym, jak zadbać o siebie w okresie świąt.</p><a href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Terminy i zapisy</a></article>
+      <article class="fmt"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Book Club</h3><p>Czytamy, a potem rozmawiamy o książkach przy kawie.</p><a href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Terminy i zapisy</a></article>
+      <article class="fmt"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Craft Girls Club</h3><p>Wieczory kreatywne: tworzymy coś własnymi rękami i każda zabiera swoją pracę do domu.</p><a href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Terminy i zapisy</a></article>
+      <article class="fmt"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>English Discussion Club</h3><p>Rozmowy po angielsku na luzie, dla dziewczyn, które chcą poćwiczyć język.</p><a href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Terminy i zapisy</a></article>
+      <article class="fmt"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Wines &amp; Friends, kolacje i spacery</h3><p>Wieczory przy winie, wspólne kolacje i spacery po mieście, często z naszymi partnerami.</p><a href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Terminy i zapisy</a></article>
+    </div>
+    <small class="note">Opisy formatów są robocze, poprawimy je razem.</small>
+  </div>
+</div>
+
+<style>
+.done{list-style:none;padding:0;margin:32px 0 0;display:grid;gap:0}
+.done li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:16px;align-items:baseline;padding:16px 0;border-top:2px solid var(--line)}
+.done li:last-child{border-bottom:2px solid var(--line)}
+.done time{font-weight:800;font-size:1.15rem}
+.done b{font-size:1.1rem}
+.done span{display:block;color:var(--soft);font-size:.95rem}
+</style>
+<div class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Realizacje</h2>
+    <p style="margin-top:14px">Ostatnie spotkania Varsovii z listopada i grudnia 2026.</p>
+    <ol class="done">
+      <li><time datetime="2026-12-11">11 grudnia</time><div><b>Christmas Craft Girls Club 3.0</b><span>Świąteczne kompozycje z gałązek i eukaliptusa, Przystań Kawiarnia</span></div></li>
+      <li><time datetime="2026-12-09">9 grudnia</time><div><b>Last Slow Friending in 2026</b><span>Make Friends in Warsaw</span></div></li>
+      <li><time datetime="2026-12-03">3 grudnia</time><div><b>Wines &amp; Friends: pre-Mikołajki</b><span>Z The Stół, Cheers! Sklep i Winebar Browarna</span></div></li>
+      <li><time datetime="2026-11-30">30 listopada</time><div><b>Psychological Discussion Club</b><span>Kawiarnia-Księgarnia Radio Telewizja</span></div></li>
+      <li><time datetime="2026-11-26">26 listopada</time><div><b>Varsovia Society kończy rok!</b><span>Urodziny społeczności</span></div></li>
+      <li><time datetime="2026-11-23">23 listopada</time><div><b>Slow Friending</b><span>Make Friends in Warsaw</span></div></li>
+      <li><time datetime="2026-11-18">18 listopada</time><div><b>Craft Girls Club 2.0</b><span>Wieczór kreatywny</span></div></li>
+      <li><time datetime="2026-11-16">16 listopada</time><div><b>Book Club 3.0</b><span>Klub książki</span></div></li>
+      <li><time datetime="2026-11-05">5 listopada</time><div><b>Slow Friending</b><span>Make Friends in Warsaw</span></div></li>
+      <li><time datetime="2026-11-02">2 listopada</time><div><b>English Discussion Club 2.0</b><span>Rozmowy po angielsku</span></div></li>
+    </ol>
+  </div>
+</div>
+</section>
+
+<!-- ===================== O MNIE ===================== -->
+<section data-view="o-mnie" hidden>
+<style>
+.me{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,64px);align-items:center}
+.arch{position:relative;aspect-ratio:4/5;border-radius:999px 999px 26px 26px;overflow:hidden;border:3px solid var(--butter);background:var(--deep);display:grid;place-items:center;color:var(--butter);--hole:var(--deep)}
+.arch svg{width:46%}
+.arch figcaption{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);padding:6px 14px;border-radius:999px;background:var(--butter);color:var(--navy);font-weight:700;font-size:.9rem;white-space:nowrap}
+.me p{margin-top:18px;font-size:1.1rem}
+.me .stat{display:flex;align-items:baseline;gap:14px;margin-top:26px;padding:16px 22px;border-radius:22px;background:var(--butter);color:var(--navy);width:fit-content;max-width:100%}
+.me .stat .big{font-size:clamp(3rem,7vw,4.4rem)}
+@media (max-width:820px){.me{grid-template-columns:minmax(0,1fr)}.arch{width:min(320px,80%);margin:0 auto}}
+</style>
+<div class="band">
+  <div class="wrap me">
+    <figure class="arch" style="margin:0"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><figcaption>Tu Twoje zdjęcie</figcaption></figure>
+    <div>
+      <h1>Cześć, jestem Esti</h1>
+      <p>To ja stoję za Varsovią. Wszystko zaczęło się od prostego pomysłu: zebrać przy jednym stole dziewczyny, które chcą kogoś poznać w Warszawie, ale nie wiedzą, od czego zacząć.</p>
+      <p>Dziś Varsovia to kluby książki i rozmów, wieczory kreatywne, kolacje i spacery. Każde spotkanie przygotowuję tak, żeby nawet osoba, która przychodzi pierwszy raz i sama, od razu poczuła się częścią grupy.</p>
+      <div class="stat"><span class="big">90+</span><span>spotkań, które<br>przeprowadziłam</span></div>
+      <small class="note">Tekst przykładowy: podmienimy go na Twoją historię.</small>
+    </div>
+  </div>
+</div>
+
+<style>
+.lonely .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
+.lonely p+p{margin-top:16px}
+.pillars{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.pillars li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;align-items:start;padding:20px;border-radius:22px;background:#26386a}
+.pillars svg{width:44px;height:44px;color:var(--butter);--hole:#26386a}
+.pillars b{display:block;color:var(--butter);font-size:1.12rem}
+.found{margin-top:24px;padding-top:20px;border-top:2px solid rgba(244,241,207,.2);font-weight:600}
+@media (max-width:820px){.lonely .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="band dark lonely">
+  <div class="wrap">
+    <div>
+      <h2>Dlaczego zapobieganie samotności</h2>
+      <p>W dużym mieście łatwo mieć wokół siebie tłum i nikogo, z kim można pogadać po pracy. Przeprowadzka, nowa praca, koniec studiów albo rozstanie to momenty, w których najłatwiej poczuć się samą.</p>
+      <p>Dlatego w Varsovii stawiamy na regularne spotkania w małych grupach. Wracasz, rozpoznajesz twarze, a z czasem znajomości przenoszą się poza nasze wydarzenia.</p>
+      <p class="found">Pracujemy też nad Fundacją Varsovia, która zajmie się zapobieganiem samotności.</p>
+    </div>
+    <ul class="pillars">
+      <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><div><b>Regularność</b>Kilka spotkań w każdym miesiącu, więc zawsze jest do czego wrócić.</div></li>
+      <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><div><b>Małe grupy</b>Kameralne grono, w którym łatwiej się odezwać i zapamiętać imiona.</div></li>
+      <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><div><b>Bez oceniania</b>Nie musisz być duszą towarzystwa. Wystarczy, że przyjdziesz.</div></li>
+    </ul>
+  </div>
+</div>
+
+<div class="band">
+  <div class="wrap">
+    <h2>Varsovia w kadrze</h2>
+    <div class="gal">
+      <figure class="ph"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><figcaption>Zdjęcie ze spotkania</figcaption></figure>
+      <figure class="ph"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><figcaption>Zdjęcie ze spotkania</figcaption></figure>
+      <figure class="ph"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><figcaption>Zdjęcie ze spotkania</figcaption></figure>
+    </div>
+    <div class="row"><a class="btn" href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Przyjdź na spotkanie</a><a class="btn alt" href="https://www.instagram.com/varsoviasociety/">Napisz do mnie na Instagramie</a></div>
+  </div>
+</div>
+</section>
+
+<!-- ===================== SKLEP ===================== -->
+<section data-view="sklep" hidden>
+<style>
+.shop{overflow:hidden}
+.shop .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center;min-height:56vh}
+.shop p{margin-top:18px;font-size:1.12rem}
+.bag{width:min(420px,100%);justify-self:center}
+.bag .tag{transform-box:fill-box;transform-origin:20% 0;animation:sway 4s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-6deg)}to{transform:rotate(5deg)}}
+@media (max-width:820px){.shop .wrap{grid-template-columns:minmax(0,1fr);min-height:0}.bag{width:min(300px,80%);order:-1}}
+</style>
+<div class="band shop">
+  <svg class="bloom" style="width:260px;left:-90px;bottom:-90px" viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>
+  <div class="wrap">
+    <div>
+      <span class="soon" style="font-size:.95rem;padding:6px 14px">wkrótce</span>
+      <h1 style="margin-top:18px">Sklep Varsovii ruszy już niedługo</h1>
+      <p>Szykujemy pierwsze rzeczy z logo Varsovii. Obserwuj nas na Instagramie, żeby nie przegapić startu, i napisz, co chciałabyś w sklepie znaleźć.</p>
+      <div class="row"><a class="btn" href="https://www.instagram.com/varsoviasociety/">Obserwuj @varsoviasociety</a></div>
+    </div>
+    <svg class="bag" viewBox="0 0 300 330" role="img" aria-label="Papierowa torba z kwiatem Varsovii">
+      <ellipse cx="150" cy="312" rx="118" ry="12" fill="#1C2A4F" opacity=".22"/>
+      <path d="M95 92 C95 40 205 40 205 92" fill="none" stroke="#1C2A4F" stroke-width="9" stroke-linecap="round"/>
+      <path d="M58 92 H242 L258 300 H42 Z" fill="#FAF8B4"/>
+      <path d="M242 92 L258 300 H214 Z" fill="#E9E59B"/>
+      <path d="M58 92 H242" stroke="#1C2A4F" stroke-width="3" opacity=".25"/>
+      <path d="M115 92 C115 56 185 56 185 92" fill="none" stroke="#1C2A4F" stroke-width="9" stroke-linecap="round"/>
+      <use href="#fl" x="95" y="132" width="110" height="110" style="color:#7AA2D2;--hole:#FAF8B4"/>
+      <text x="142" y="276" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="22" letter-spacing="2" fill="#1C2A4F">VARSOVIA</text>
+      <g class="tag">
+        <path d="M232 98 C240 120 250 132 262 140" fill="none" stroke="#1C2A4F" stroke-width="2"/>
+        <rect x="236" y="136" width="58" height="32" rx="7" fill="#1C2A4F"/>
+        <text x="265" y="157" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="12" fill="#FAF8B4">soon</text>
+      </g>
+    </svg>
+  </div>
+</div>
+</section>
+
+<!-- ===================== REGULAMIN ===================== -->
+<style>
+.doc{max-width:820px;margin:0 auto;padding:clamp(24px,4vw,48px);border-radius:26px;background:var(--paper)}
+.doc h1{font-size:clamp(2.1rem,4.4vw,2.8rem)}
+.doc h2{font-size:1.35rem;margin-top:32px}
+.doc p,.doc li{max-width:none}
+.doc ol,.doc ul{padding-left:1.3em}.doc li{margin-top:6px}
+.draft{margin:18px 0 8px;padding:14px 18px;border-radius:16px;background:var(--butter);color:var(--navy);font-weight:600}
+.blank{padding:1px 8px;border-radius:8px;background:var(--butter);color:var(--navy);font-weight:700;white-space:nowrap}
+</style>
+<section data-view="regulamin" hidden>
+<div class="band">
+  <article class="doc">
+    <h1>Regulamin wydarzeń</h1>
+    <p class="draft">Wersja podstawowa. Dopisz pełny adres, KRS i NIP spółki i najlepiej daj ją do sprawdzenia prawnikowi.</p>
+    <h2>1. Organizator</h2>
+    <p>Wydarzenia Varsovia Society organizuje CZTERY LITERY sp. z o.o. z siedzibą w Warszawie. Kontakt: varsoviasociety@gmail.com.</p>
+    <h2>2. Zapisy</h2>
+    <ol>
+      <li>Na wydarzenia zapisujesz się przez platformę Luma (luma.com). Wkrótce zapisy będą możliwe także na tej stronie.</li>
+      <li>Niektóre wydarzenia wymagają zatwierdzenia zapisu przez organizatorkę. Informację o tym znajdziesz w opisie wydarzenia.</li>
+      <li>Po zapisie dostajesz potwierdzenie na adres e-mail podany przy rejestracji.</li>
+    </ol>
+    <h2>3. Płatności i zwroty</h2>
+    <ol>
+      <li>Cena biletu jest podana przy każdym wydarzeniu. Płatności obsługuje Luma.</li>
+      <li>Pełny zwrot jest możliwy, jeśli zrezygnujesz najpóźniej 72 godziny przed rozpoczęciem wydarzenia. Dzięki temu osoba z listy rezerwowej może zająć Twoje miejsce.</li>
+      <li>Jeśli odwołamy wydarzenie, zwracamy całą kwotę.</li>
+      <li>Kody rabatowe obniżają cenę biletu na zasadach podanych przy kodzie i nie podlegają wymianie na gotówkę.</li>
+    </ol>
+    <h2>4. Zasady na spotkaniach</h2>
+    <ol>
+      <li>Traktujemy się z szacunkiem. Na spotkaniach nie ma miejsca na dyskryminację ani nękanie.</li>
+      <li>Organizatorka może poprosić o opuszczenie wydarzenia osobę, która narusza te zasady.</li>
+      <li>Na spotkaniach możemy robić zdjęcia do naszych mediów społecznościowych. Jeśli nie chcesz być na zdjęciach, powiedz nam o tym na miejscu albo napisz do nas.</li>
+    </ol>
+    <h2>5. Reklamacje</h2>
+    <p>Uwagi i reklamacje wyślij na varsoviasociety@gmail.com. Odpowiemy w ciągu 14 dni.</p>
+    <h2>6. Zmiany regulaminu</h2>
+    <p>Możemy zmieniać regulamin. Wydarzenia, na które zapisałaś się wcześniej, odbywają się na dotychczasowych zasadach.</p>
+  </article>
+</div>
+</section>
+
+<!-- ===================== POLITYKA PRYWATNOŚCI ===================== -->
+<section data-view="prywatnosc" hidden>
+<div class="band">
+  <article class="doc">
+    <h1>Polityka prywatności</h1>
+    <p class="draft">Wersja podstawowa. Dopisz pełny adres, KRS i NIP spółki i najlepiej daj ją do sprawdzenia prawnikowi.</p>
+    <h2>1. Administrator danych</h2>
+    <p>Administratorem Twoich danych osobowych jest CZTERY LITERY sp. z o.o. z siedzibą w Warszawie. W sprawach danych osobowych napisz na varsoviasociety@gmail.com.</p>
+    <h2>2. Jakie dane zbieramy</h2>
+    <ul>
+      <li>Przy zapisie na wydarzenie: imię, adres e-mail, odpowiedzi na pytania w formularzu zapisu oraz informacje o płatności.</li>
+      <li>Gdy do nas piszesz (mailem lub na Instagramie): dane, które nam przekażesz w wiadomości.</li>
+      <li>Na spotkaniach: Twój wizerunek, jeśli zgodzisz się na zdjęcia.</li>
+    </ul>
+    <h2>3. Po co i na jakiej podstawie</h2>
+    <ul>
+      <li>Organizacja wydarzenia, na które się zapisałaś: art. 6 ust. 1 lit. b RODO.</li>
+      <li>Odpowiedzi na wiadomości i zaproszenia na kolejne wydarzenia: nasz prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO.</li>
+      <li>Rozliczenia i księgowość: obowiązek prawny, art. 6 ust. 1 lit. c RODO.</li>
+      <li>Publikacja zdjęć: Twoja zgoda, art. 6 ust. 1 lit. a RODO. Zgodę możesz w każdej chwili wycofać.</li>
+    </ul>
+    <h2>4. Komu przekazujemy dane</h2>
+    <p>Korzystamy z usług firm, które pomagają nam działać: Luma (zapisy na wydarzenia), Stripe (płatności przez Lumę), Google (poczta e-mail i czcionki na stronie), GitHub (hosting tej strony) i Meta (Instagram, gdy piszesz do nas tam). Część z nich ma siedzibę w USA. Dane trafiają tam na podstawie decyzji Komisji Europejskiej (EU-US Data Privacy Framework) lub standardowych klauzul umownych.</p>
+    <h2>5. Jak długo przechowujemy dane</h2>
+    <ul>
+      <li>Dane z zapisu: do zakończenia wydarzenia i rozliczeń, a dokumenty księgowe przez 5 lat od końca roku podatkowego.</li>
+      <li>Dane do zaproszeń na kolejne wydarzenia: do czasu, aż się z nich wypiszesz lub zgłosisz sprzeciw.</li>
+    </ul>
+    <h2>6. Twoje prawa</h2>
+    <p>Masz prawo do dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia oraz sprzeciwu. Jeśli uważasz, że przetwarzamy dane niezgodnie z prawem, możesz złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych.</p>
+    <h2>7. Pliki cookies</h2>
+    <p>Ta strona nie używa własnych plików cookies ani narzędzi analitycznych. Osadzony kalendarz Luma i czcionki Google łączą się z serwerami tych firm i mogą zapisywać własne pliki według ich polityk prywatności.</p>
+    <h2>8. Zmiany</h2>
+    <p>Gdy zmienimy politykę prywatności, opublikujemy nową wersję na tej stronie.</p>
+  </article>
+</div>
+</section>
+
+</main>
+
+<!-- ===== stopka ===== -->
+<style>
+.foot{background:#1C2A4F;color:#F4F1CF}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:28px 56px;align-items:start}
+.foot .mark{color:var(--butter);--hole:#1C2A4F}
+.foot .mark .word svg{--hole:#1C2A4F}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.foot a{display:inline-flex;min-height:36px;align-items:center;text-underline-offset:4px}
+.foot b{display:block;color:var(--butter);margin-bottom:6px}
+.foot .copy{grid-column:1/-1;max-width:none;font-size:.9rem;opacity:.75;padding-top:18px;border-top:2px solid rgba(244,241,207,.15)}
+@media (max-width:820px){.foot .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.foot .brand{grid-column:1/-1}}
+</style>
+<footer class="band foot">
+  <div class="wrap">
+    <div class="brand">
+      <a class="mark" href="#glowna" aria-label="Varsovia Society, strona główna"><span class="word">VARS<svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>VIA</span><span class="sub">SOCIETY</span></a>
+      <p style="margin-top:18px;max-width:34ch">Społeczność kobiet w Warszawie. Kontakt: <a href="mailto:varsoviasociety@gmail.com">varsoviasociety@gmail.com</a></p>
+    </div>
+    <div><b>Strona</b><ul><li><a href="#eventy">Eventy</a></li><li><a href="#o-mnie">O mnie</a></li><li><a href="#sklep">Sklep</a></li><li><a href="#regulamin">Regulamin</a></li><li><a href="#prywatnosc">Polityka prywatności</a></li></ul></div>
+    <div><b>Znajdziesz nas</b><ul><li><a href="https://www.instagram.com/varsoviasociety/">Instagram</a></li><li><a href="https://www.tiktok.com/@varsoviasociety">TikTok</a></li><li><a href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Kalendarz na Lumie</a></li></ul></div>
+    <p class="copy">© <span id="yr">2026</span> Varsovia Society</p>
+  </div>
+</footer>
+
+<script>
+{
+  const views = [...document.querySelectorAll('[data-view]')];
+  const tabs = [...document.querySelectorAll('.tabs a[data-v]')];
+  const names = {glowna:'', eventy:'Eventy', 'o-mnie':'O mnie', sklep:'Sklep', regulamin:'Regulamin', prywatnosc:'Polityka prywatności'};
+  function show(first){
+    const h = decodeURIComponent((location.hash || '').slice(1));
+    const v = views.some(x => x.dataset.view === h) ? h : 'glowna';
+    views.forEach(x => { x.hidden = x.dataset.view !== v; });
+    tabs.forEach(t => { if (t.dataset.v === v) t.setAttribute('aria-current','page'); else t.removeAttribute('aria-current'); });
+    document.title = (names[v] ? names[v] + ' · ' : '') + 'Varsovia Society';
+    if (!first) window.scrollTo(0, 0);
+  }
+  addEventListener('hashchange', () => show(false));
+  show(true);
+
+  // Kalendarz Luma wyświetla się tylko na prawdziwej stronie (w podglądzie zewnętrzne ramki są blokowane)
+  const box = document.getElementById('luma');
+  if (/(^|\.)varsoviasociety\.com$|github\.io$/.test(location.hostname)) {
+    const f = document.createElement('iframe');
+    f.src = 'https://lu.ma/embed/calendar/cal-dckQ6LqQgrIitRF/events';
+    f.title = 'Kalendarz Varsovia Society na Lumie';
+    f.loading = 'lazy';
+    f.allowFullscreen = true;
+    box.replaceChildren(f);
+  }
+  document.getElementById('yr').textContent = String(new Date().getFullYear());
+
+  // Jasny / ciemny motyw (domyślnie jasny, wybór zapamiętany w przeglądarce)
+  const root = document.documentElement;
+  const mode = document.getElementById('mode');
+  const meta = document.querySelector('meta[name="theme-color"]');
+  function paint(){
+    const dark = root.dataset.theme === 'dark';
+    mode.setAttribute('aria-label', dark ? 'Włącz jasny motyw' : 'Włącz ciemny motyw');
+    mode.setAttribute('aria-pressed', String(dark));
+    if (meta) meta.content = dark ? '#121c34' : '#7AA2D2';
+  }
+  mode.addEventListener('click', () => {
+    root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('vs-theme', root.dataset.theme); } catch (e) {}
+    paint();
+  });
+  paint();
+}
+</script>
+</body>
+</html>
