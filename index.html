@@ -434,7 +434,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
 .mailcard{position:relative;overflow:hidden;padding:clamp(24px,4vw,40px);border-radius:26px;background:var(--butter);color:var(--navy);transform:rotate(-1.2deg)}
 .mailcard svg{position:absolute;width:110px;right:-24px;top:-24px;color:#7AA2D2;--hole:var(--butter)}
 .mailcard span{display:block;font-weight:600}
-.mailcard a.mail{display:block;margin-top:8px;font-weight:800;font-stretch:88%;font-size:clamp(1.35rem,3.6vw,2rem);line-height:1.15;overflow-wrap:anywhere;text-decoration:none}
+.mailcard a.mail{display:block;margin-top:8px;font-weight:800;font-stretch:88%;font-size:clamp(1.2rem,2.6vw,1.8rem);line-height:1.15;overflow-wrap:break-word;text-decoration:none}
 .mailcard .row{margin-top:22px}
 .mailcard .btn{background:var(--navy);color:var(--butter);border-color:var(--navy)}
 .mailcard .btn.alt{background:transparent;color:var(--navy)}
@@ -452,7 +452,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
     <div class="mailcard">
       <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>
       <span>Napisz maila</span>
-      <a class="mail" href="mailto:estera@varsoviasociety.com">estera@varsoviasociety.com</a>
+      <a class="mail" href="mailto:estera@varsoviasociety.com">estera@<wbr>varsoviasociety.com</a>
       <div class="row"><a class="btn" href="mailto:estera@varsoviasociety.com">Napisz wiadomość</a><button class="btn alt" id="copymail" type="button">Kopiuj adres</button></div>
       <span id="copied" role="status" aria-live="polite"></span>
     </div>
