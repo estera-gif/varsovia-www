@@ -131,7 +131,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
 .mode:hover .lbl{text-decoration:underline;text-underline-offset:4px}
 @media (max-width:560px){.mode .lbl{display:none}}
 @media (max-width:560px){.top{gap:10px 12px}.top .cta{padding:8px 16px}}
-@media (max-width:1500px){.tabs{order:3;margin:0 calc(-1*max(5vw,16px));padding:0 max(5vw,16px);width:calc(100% + 2*max(5vw,16px))}.mode{margin-left:auto}}
+@media (max-width:1660px){.tabs{order:3;margin:0 calc(-1*max(5vw,16px));padding:0 max(5vw,16px);width:calc(100% + 2*max(5vw,16px))}.mode{margin-left:auto}}
 </style>
 <header class="top">
   <a class="mark" href="#glowna" aria-label="Varsovia Society, strona główna">
@@ -139,13 +139,14 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
     <span class="sub">SOCIETY</span>
   </a>
   <nav class="tabs scroll" aria-label="Zakładki strony">
-    <a href="#glowna" data-v="glowna">Główna</a>
-    <a href="#eventy" data-v="eventy">Eventy</a>
-    <a href="#membership" data-v="membership">Membership <span class="soon">wkrótce</span></a>
+    <a href="#glowna" data-v="glowna">Strona główna</a>
+    <a href="#eventy" data-v="eventy">Spotkania</a>
     <a href="#o-mnie" data-v="o-mnie">O mnie</a>
     <a href="#wspolpraca" data-v="wspolpraca">Współpraca</a>
+    <a href="#membership" data-v="membership">Membership <span class="soon">wkrótce</span></a>
     <a href="#sklep" data-v="sklep">Sklep <span class="soon">wkrótce</span></a>
     <a href="#kontakt" data-v="kontakt">Kontakt</a>
+    <a href="#faq" data-v="faq">FAQ</a>
   </nav>
   <button class="mode" id="mode" type="button" role="switch" aria-checked="false" aria-label="Tryb nocny">
     <span class="sw" aria-hidden="true">
@@ -186,11 +187,12 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
   <svg class="bloom" style="width:70px;left:46%;top:24px;--r:30deg;--k:.3s" viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>
   <div class="wrap hero-grid">
     <div>
-      <h1>Warszawska społeczność, w której dbamy o siebie i o siebie nawzajem</h1>
-      <p class="lead">Varsovia to miejsce dla wszystkich, którzy chcą zadbać o dobrostan psychiczny i nie być w mieście samotnie. Organizujemy kameralne spotkania: kluby rozmów i książki, wieczory kreatywne, kolacje i spacery. Możesz przyjść z kimś bliskim albo w pojedynkę.</p>
+      <h1>Warszawska społeczność, w której łatwiej poznawać ludzi i być sobą</h1>
+      <p class="lead">Varsovia to społeczność dla osób, które chcą poznawać nowych ludzi, próbować nowych rzeczy i poczuć się bardziej u siebie w Warszawie.</p>
+      <p class="lead" style="margin-top:12px">Organizujemy kameralne spotkania, kluby rozmów, wieczory kreatywne, kolacje i spacery. Bez presji, bez konieczności przychodzenia z kimś. Po prostu przyjdź i poznaj nas!</p>
       <div class="row">
         <a class="btn" href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Zapisz się na spotkanie</a>
-        <a class="btn alt" href="#eventy">Zobacz eventy</a>
+        <a class="btn alt" href="#eventy">Zobacz najbliższe spotkania</a>
       </div>
     </div>
     <div class="hero-art">
@@ -219,13 +221,15 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips span{padding:8px 14px;border-radius:999px;background:var(--navy);color:var(--butter);font-weight:700;font-size:.95rem;transition:rotate .4s var(--spring),scale .4s var(--spring)}
 .chips span:hover{rotate:-3deg;scale:1.06}
+.chips span.etc{background:none;color:var(--navy);padding:8px 4px}
+.chips span.etc:hover{rotate:none;scale:none}
 @media (max-width:820px){.facts .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <div class="band facts">
   <div class="wrap">
     <div><span class="big" data-count="90">90+</span><p>spotkań za nami</p></div>
     <div class="chips" data-stagger="pop" aria-label="Formaty spotkań">
-      <span>Slow Friending</span><span>Book Club</span><span>Craft Girls Club</span><span>Psychological Discussion Club</span><span>English Discussion Club</span><span>Kolacje i spacery</span>
+      <span>Slow Friending</span><span>Book Club</span><span>Craft Girls Club</span><span>Psychological Discussion Club</span><span>English Discussion Club</span><span>Kolacje i spacery</span><span>Foodie Girls Club</span><span>Spanish Speaking Club</span><span>Girls Travel Club</span><span>Movie Night</span><span class="etc">i dużo więcej</span>
     </div>
   </div>
 </div>
@@ -236,15 +240,17 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
 .cols > div:hover svg{rotate:72deg}
 .cols .in svg{animation:bloom-in 1s var(--spring) calc(var(--i,0)*90ms + .15s) backwards}
 .cols p{margin-top:10px}
+.kick{font-weight:700;font-size:1.1rem;color:var(--soft);margin-bottom:10px}
 @media (max-width:820px){.cols{grid-template-columns:minmax(0,1fr)}}
 </style>
 <div class="band">
   <div class="wrap">
-    <h2 class="rv">Czym jest Varsovia</h2>
+    <p class="kick rv">Więcej niż wydarzenia</p>
+    <h2 class="rv" style="--i:1">Miejsce, w którym łatwiej nawiązywać znajomości</h2>
     <div class="cols" data-stagger>
-      <div><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Dobrostan psychiczny</h3><p>Rozmawiamy o emocjach, odpoczywamy od pośpiechu i uczymy się dbać o siebie w dobrym towarzystwie.</p></div>
-      <div><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Kameralne grupy</h3><p>Spotykamy się w małym gronie, żeby każdy miał szansę porozmawiać, a nie tylko posłuchać.</p></div>
-      <div><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Bez presji</h3><p>Nie musisz nikogo znać ani nikogo namawiać. Na miejscu poznasz osoby, które też mają ochotę na dobry wieczór.</p></div>
+      <div><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Dobrostan psychiczny</h3><p>Tworzymy przestrzeń do rozmów o emocjach, codzienności i tym, co dla nas ważne. Bez oceniania i udawania, że wszystko zawsze jest idealnie.</p></div>
+      <div><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Kameralne grupy</h3><p>Stawiamy na małe grupy, w których łatwiej się poznać, swobodnie rozmawiać i zapamiętać swoje imiona.</p></div>
+      <div><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Bez presji</h3><p>Możesz przyjść sama, z kimś bliskim albo poznać nowych ludzi już na miejscu. Nie musisz być duszą towarzystwa ani mieć gotowego tematu do rozmowy.</p></div>
     </div>
   </div>
 </div>
@@ -261,11 +267,11 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
 </style>
 <div class="band" style="padding-top:0">
   <div class="wrap">
-    <h2 class="rv">Jak to działa</h2>
+    <h2 class="rv">Jak to działa?</h2>
     <ol class="steps" data-stagger>
-      <li><h3>Wybierz spotkanie</h3><p>Wszystkie terminy są w kalendarzu Varsovii.</p></li>
-      <li><h3>Zapisz się</h3><p>Zapisy prowadzimy przez Lumę, a wkrótce także tutaj. Potwierdzenie dostaniesz mailem.</p></li>
-      <li><h3>Przyjdź</h3><p>W pojedynkę albo z kimś bliskim. Resztą zajmiemy się my.</p></li>
+      <li><h3>Wybierz spotkanie</h3><p>Sprawdź kalendarz i znajdź wydarzenie, które najbardziej Ci odpowiada.</p></li>
+      <li><h3>Zapisz się</h3><p>Zarezerwuj miejsce przez luma.com, a wkrótce także tutaj. Potwierdzenie i wszystkie szczegóły otrzymasz na maila.</p></li>
+      <li><h3>Przyjdź i nas poznaj</h3><p>Możesz przyjść solo lub z kimś bliskim. Zadbamy o atmosferę, w której łatwo poczuć się częścią grupy.</p></li>
     </ol>
   </div>
 </div>
@@ -302,11 +308,11 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
   <div class="wrap">
     <h2 class="rv">Z naszych spotkań</h2>
     <div class="gal rv">
-      <a class="ph" href="#eventy"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><span class="cap">Psychological Discussion Club</span><span class="more"><span><span class="desc">Rozmowy o emocjach i codzienności w kameralnym gronie.</span><span class="go">Zobacz terminy</span></span></span></a>
-      <a class="ph" href="#eventy"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><span class="cap">Slow Friending</span><span class="more"><span><span class="desc">Poznawanie nowych osób bez pośpiechu. Dobry start na pierwszy raz.</span><span class="go">Zobacz terminy</span></span></span></a>
-      <a class="ph" href="#eventy"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><span class="cap">Craft Girls Club</span><span class="more"><span><span class="desc">Wieczory kreatywne, z których każdy wychodzi z własną pracą.</span><span class="go">Zobacz terminy</span></span></span></a>
-      <a class="ph" href="#eventy"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><span class="cap">Book Club</span><span class="more"><span><span class="desc">Czytamy, a potem rozmawiamy o książkach przy kawie.</span><span class="go">Zobacz terminy</span></span></span></a>
-      <a class="ph" href="#eventy"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><span class="cap">Kolacje i spacery</span><span class="more"><span><span class="desc">Wspólne kolacje i spacery po Warszawie.</span><span class="go">Zobacz terminy</span></span></span></a>
+      <a class="ph" href="#eventy"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><span class="cap">Psychological Discussion Club</span><span class="more"><span><span class="desc">Spotkania poświęcone emocjom, relacjom i codziennym wyzwaniom.</span><span class="go">Zobacz terminy</span></span></span></a>
+      <a class="ph" href="#eventy"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><span class="cap">Slow Friending</span><span class="more"><span><span class="desc">Poznawanie nowych osób bez pośpiechu i niezręcznego small talku.</span><span class="go">Zobacz terminy</span></span></span></a>
+      <a class="ph" href="#eventy"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><span class="cap">Craft Girls Club</span><span class="more"><span><span class="desc">Kreatywne wieczory, podczas których tworzymy coś własnymi rękami.</span><span class="go">Zobacz terminy</span></span></span></a>
+      <a class="ph" href="#eventy"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><span class="cap">Book Club</span><span class="more"><span><span class="desc">Czytamy, dzielimy się przemyśleniami i rozmawiamy o książkach.</span><span class="go">Zobacz terminy</span></span></span></a>
+      <a class="ph" href="#eventy"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><span class="cap">Kolacje i spacery</span><span class="more"><span><span class="desc">Odkrywamy Warszawę, próbujemy nowych miejsc i spędzamy czas razem.</span><span class="go">Zobacz terminy</span></span></span></a>
     </div>
     <small class="note">Miejsca na zdjęcia: podmienimy je na Wasze zdjęcia ze spotkań.</small>
   </div>
@@ -315,7 +321,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
 <style>
 .dark{background:#1C2A4F;color:#F4F1CF}
 .dark .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center}
-.dark h2{color:var(--butter)}.dark p{margin-top:18px;font-size:1.1rem}
+.dark h2{color:var(--butter)}.dark p{margin-top:18px;font-size:1.1rem}.dark p+p{margin-top:12px}
 .dark .btn{background:var(--butter);color:var(--navy);border-color:var(--butter)}
 .dark .flw{color:#2c3f6b;--hole:#1C2A4F;width:min(260px,60%);justify-self:center;animation:spin 40s linear infinite}
 @media (max-width:820px){.dark .wrap{grid-template-columns:minmax(0,1fr)}.dark .flw{display:none}}
@@ -324,8 +330,10 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
   <div class="wrap">
     <div class="rv">
       <h2>Mniej samotności w dużym mieście</h2>
-      <p>W Warszawie łatwo być wśród ludzi i jednocześnie czuć się samotnie. Varsovia jest po to, żeby to zmieniać: spotkanie po spotkaniu, w grupie, do której chce się wracać.</p>
-      <div class="row"><a class="btn" href="#o-mnie">Dlaczego to dla mnie ważne</a></div>
+      <p>Warszawa daje mnóstwo możliwości, ale poznawanie nowych ludzi w dorosłym życiu wcale nie jest takie proste. Nowa praca, przeprowadzka czy zmiana otoczenia potrafią sprawić, że trudno znaleźć swoje miejsce.</p>
+      <p>Varsovia powstała po to, żeby trochę to zmienić. Tworzymy okazje do spotkań, rozmów i znajomości, które mogą wykraczać poza jedno wydarzenie.</p>
+      <p>Bo czasem wystarczy jedno spotkanie, żeby poczuć się trochę bardziej u siebie.</p>
+      <div class="row"><a class="btn" href="#o-mnie">Dlaczego stworzyłam społeczność?</a></div>
     </div>
     <svg class="flw" viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>
   </div>
@@ -340,7 +348,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
   <svg class="bloom" style="width:160px;right:-50px;bottom:-50px;--r:25deg;--k:.15s" viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>
   <div class="wrap rv">
     <h2>Najbliższe spotkania czekają w kalendarzu</h2>
-    <p>Zajrzyj, wybierz coś dla siebie i do zobaczenia przy stole.</p>
+    <p>Zajrzyj, wybierz coś dla siebie i do zobaczenia!</p>
     <div class="row">
       <a class="btn" href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Zobacz kalendarz</a>
       <a class="btn alt" href="https://www.instagram.com/varsoviasociety/">Obserwuj na Instagramie</a>
@@ -393,14 +401,15 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
 </style>
 <div class="band pagehead">
   <div class="wrap">
-    <h1 class="rv">Eventy</h1>
-    <p class="rv" style="--i:1">Najbliższe spotkania Varsovii. Kliknij w wydarzenie, żeby się zapisać.</p>
+    <h1 class="rv">Znajdź swoje następne spotkanie</h1>
+    <p class="rv" style="--i:1">Nie musisz mieć planów ani znać tu wszystkich. Wybierz wydarzenie, które Cię zaciekawi, i dołącz do naszej społeczności.</p>
+    <p class="rv" style="--i:2;margin-top:10px">Najbliższe spotkania Varsovii znajdziesz poniżej.</p>
     <div class="evlist" id="evlist" aria-live="polite">
       <div class="ev-state loading"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><p>Wczytujemy najbliższe spotkania…</p></div>
     </div>
     <div class="direct rv">
       <span class="soon">wkrótce</span>
-      <div><strong>Zapisy z rabatem prosto na tej stronie</strong>A z Varsovia Membership będziesz mieć stałe 20% zniżki na wszystkie eventy.</div>
+      <div><strong>Wracaj częściej, płać mniej!</strong>Z Varsovia Society Membership otrzymasz stałe 20% zniżki na wszystkie wydarzenia. Dla tych, którzy lubią być z nami częściej.</div>
       <a class="btn" href="#membership">Poznaj Membership</a>
     </div>
   </div>
@@ -421,14 +430,13 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
   <div class="wrap">
     <h2 class="rv">Nasze formaty</h2>
     <div class="formats" data-stagger>
-      <article class="fmt"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Slow Friending</h3><p>Poznawanie nowych osób bez pośpiechu, w małych grupach. Dobry start, jeśli przychodzisz do Varsovii pierwszy raz.</p><a href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Terminy i zapisy</a></article>
-      <article class="fmt"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Psychological Discussion Club</h3><p>Rozmowy o emocjach i codzienności, np. o tym, jak zadbać o siebie w okresie świąt.</p><a href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Terminy i zapisy</a></article>
-      <article class="fmt"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Book Club</h3><p>Czytamy, a potem rozmawiamy o książkach przy kawie.</p><a href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Terminy i zapisy</a></article>
-      <article class="fmt"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Craft Girls Club</h3><p>Wieczory kreatywne: tworzymy coś własnymi rękami i każdy zabiera swoją pracę do domu.</p><a href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Terminy i zapisy</a></article>
-      <article class="fmt"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>English Discussion Club</h3><p>Rozmowy po angielsku na luzie, dla osób, które chcą poćwiczyć język.</p><a href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Terminy i zapisy</a></article>
-      <article class="fmt"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Kolacje i spacery</h3><p>Wspólne kolacje i spacery po mieście, często z naszymi partnerami.</p><a href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Terminy i zapisy</a></article>
+      <article class="fmt"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Slow Friending</h3><p>Poznawanie nowych osób bez pośpiechu i niezręcznego small talku. Kameralne spotkania, ciekawe pytania i przestrzeń na rozmowy, które mogą przerodzić się w coś więcej.</p><a href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Zapisz się →</a></article>
+      <article class="fmt"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Psychological Discussion Club</h3><p>Spotkania poświęcone emocjom, relacjom i codziennym wyzwaniom. Rozmawiamy, wymieniamy doświadczenia i wspólnie szukamy nowych perspektyw.</p><a href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Zapisz się →</a></article>
+      <article class="fmt"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Book Club</h3><p>Czytamy, dzielimy się przemyśleniami i rozmawiamy o książkach. Nie musisz być molem książkowym – wystarczy ciekawość i ochota na dobrą rozmowę.</p><a href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Zapisz się →</a></article>
+      <article class="fmt"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Craft Girls Club</h3><p>Kreatywne wieczory, podczas których tworzymy coś własnymi rękami. Trochę twórczego chaosu, dużo dobrej atmosfery i coś, co możesz zabrać ze sobą do domu.</p><a href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Zapisz się →</a></article>
+      <article class="fmt"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>English Discussion Club</h3><p>Rozmowy po angielsku w swobodnej atmosferze. Ćwiczymy język, poznajemy nowe osoby i przełamujemy barierę mówienia.</p><a href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Zapisz się →</a></article>
+      <article class="fmt"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Kolacje i spacery</h3><p>Odkrywamy Warszawę, próbujemy nowych miejsc i spędzamy czas razem. Bo dobre znajomości często zaczynają się przy wspólnym stole.</p><a href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Zapisz się →</a></article>
     </div>
-    <small class="note">Opisy formatów są robocze, poprawimy je razem.</small>
   </div>
 </div>
 
@@ -447,8 +455,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
 </style>
 <div class="band" style="padding-top:0">
   <div class="wrap">
-    <h2 class="rv">Realizacje</h2>
-    <p class="rv" style="margin-top:14px">Ostatnie spotkania Varsovii z listopada i grudnia 2026.</p>
+    <h2 class="rv">Już się spotkaliśmy!</h2>
+    <p class="rv" style="margin-top:14px">Zobacz, co działo się na naszych ostatnich wydarzeniach. Każde spotkanie to nowi ludzie, rozmowy i kolejne wspomnienia.</p>
     <ol class="done" data-stagger>
       <li><time datetime="2026-12-11">11 grudnia</time><div><b>Christmas Craft Girls Club 3.0</b><span>Świąteczne kompozycje z gałązek i eukaliptusa, Przystań Kawiarnia</span></div></li>
       <li><time datetime="2026-12-09">9 grudnia</time><div><b>Last Slow Friending in 2026</b><span>Make Friends in Warsaw</span></div></li>
@@ -470,6 +478,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
 .mem{overflow:hidden}
 .mem .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
 .mem p{margin-top:18px;font-size:1.12rem}
+.mem p.mlead{font-weight:800;font-size:1.3rem}
+.mem .mlead + p{margin-top:10px}
 /* karta członkowska: przechyla się za kursorem */
 .mstage{perspective:1000px;justify-self:center;width:min(460px,100%)}
 .mcard{position:relative;aspect-ratio:1.586;border-radius:26px;padding:clamp(20px,3vw,30px);background:var(--navy);color:var(--butter);overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 34px 60px -30px rgba(10,18,40,.75);transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) rotate(-5deg);transition:transform .7s var(--spring)}
@@ -494,18 +504,20 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
   <div class="wrap">
     <div>
       <span class="soon rv" style="font-size:.95rem;padding:6px 14px;display:inline-block">wkrótce</span>
-      <h1 class="rv" style="margin-top:18px;--i:1">Varsovia Membership</h1>
-      <p class="rv" style="--i:2">Stała zniżka 20% na wszystkie wydarzenia Varsovii. Dla osób, które lubią do nas wracać.</p>
-      <div class="row rv" style="--i:3"><a class="btn memmail" href="mailto:estera@varsoviasociety.com">Chcę dołączyć</a><a class="btn alt" href="#eventy">Zobacz eventy</a></div>
+      <h1 class="rv" style="margin-top:18px;--i:1">Varsovia Society Membership</h1>
+      <p class="rv mlead" style="--i:2">Lubisz wracać? Mamy coś dla Ciebie.</p>
+      <p class="rv" style="--i:2">Varsovia Society Membership to nasz sposób na podziękowanie osobom, które regularnie tworzą tę społeczność.</p>
+      <p class="rv" style="--i:3">Dołącz do Membership i korzystaj ze stałej zniżki 20% na wszystkie wydarzenia Varsovii.</p>
+      <div class="row rv" style="--i:3"><a class="btn memmail" href="mailto:estera@varsoviasociety.com">Dołącz do Membership</a><a class="btn alt" href="#eventy">Zobacz spotkania</a></div>
     </div>
     <div class="mstage" aria-hidden="true">
       <div class="mcard">
         <svg class="big-fl" viewBox="0 0 100 100"><use href="#fl"/></svg>
         <div class="mtop">
-          <span class="mark"><span class="word">VARS<svg viewBox="0 0 100 100"><use href="#fl"/></svg>VIA</span><span class="sub">MEMBERSHIP</span></span>
+          <span class="mark"><span class="word">VARS<svg viewBox="0 0 100 100"><use href="#fl"/></svg>VIA</span><span class="sub">SOCIETY</span></span>
           <span class="mtag">member</span>
         </div>
-        <div class="mbot"><span class="pct">−20%</span><span class="mwho">na wszystkie eventy</span></div>
+        <div class="mbot"><span class="pct">−20%</span><span class="mwho">na wszystkie spotkania</span></div>
       </div>
     </div>
   </div>
@@ -513,13 +525,12 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
 
 <div class="band" style="padding-top:0">
   <div class="wrap">
-    <h2 class="rv">Co daje Membership</h2>
+    <h2 class="rv">Co daje Membership?</h2>
     <div class="offers" data-stagger>
-      <article class="offer"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Stałe 20% zniżki</h3><p>Na każde wydarzenie Varsovii, bez szukania kodów rabatowych.</p></article>
-      <article class="offer"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Zapisy prosto na stronie</h3><p>Wkrótce zapiszesz się na eventy tutaj, a zniżka naliczy się sama.</p></article>
+      <article class="offer"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Stałe 20% zniżki</h3><p>Na wszystkie wydarzenia Varsovii. Bez szukania kodów i czekania na specjalne okazje.</p></article>
+      <article class="offer"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Prostsze zapisy</h3><p>Wkrótce zapiszesz się na wydarzenia bezpośrednio przez naszą stronę, a zniżka naliczy się automatycznie.</p></article>
     </div>
-    <p class="rv" style="margin-top:24px;font-weight:700">Cenę i szczegóły podamy wkrótce. Napisz do nas, a damy znać, gdy Membership wystartuje.</p>
-    <small class="note">Opis Membership jest roboczy, uzupełnimy go razem.</small>
+    <p class="rv" style="margin-top:24px;font-weight:700">Ceny i szczegóły Membership przedstawimy już wkrótce. Zostaw nam wiadomość, a damy Ci znać, kiedy ruszą zapisy.</p>
   </div>
 </div>
 </section>
@@ -537,9 +548,11 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
 .arch.in svg{animation:bloom-in 1.2s var(--spring) .4s backwards}
 .arch figcaption{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);padding:6px 14px;border-radius:999px;background:var(--butter);color:var(--navy);font-weight:700;font-size:.9rem;white-space:nowrap}
 .me p{margin-top:18px;font-size:1.1rem}
+.me p + p{margin-top:12px}
 .stat{display:flex;align-items:baseline;gap:14px;margin-top:26px;padding:16px 22px;border-radius:22px;background:var(--butter);color:var(--navy);width:fit-content;max-width:100%}
 .stat .big{font-size:clamp(3rem,7vw,4.4rem)}
 .stat > span:last-child{font-weight:700}
+.stat small{display:block;font-weight:600;font-size:.95rem;opacity:.85;margin-top:4px}
 @media (max-width:820px){.me{grid-template-columns:minmax(0,1fr)}.arch{width:min(320px,80%);margin:0 auto}}
 @media (prefers-reduced-motion:reduce){.js .arch:not(.in){clip-path:none}}
 </style>
@@ -547,11 +560,12 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
   <div class="wrap me">
     <figure class="arch" style="margin:0"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><figcaption>Tu Twoje zdjęcie</figcaption></figure>
     <div>
-      <h1 class="rv">Cześć, jestem Esti</h1>
-      <p class="rv" style="--i:1">To ja stoję za Varsovią. Wszystko zaczęło się od prostego pomysłu: zebrać przy jednym stole ludzi, którzy chcą kogoś poznać w Warszawie i lepiej o siebie zadbać, ale nie wiedzą, od czego zacząć.</p>
-      <p class="rv" style="--i:2">Dziś Varsovia to kluby książki i rozmów, wieczory kreatywne, kolacje i spacery. Każde spotkanie przygotowuję tak, żeby nawet osoba, która przychodzi pierwszy raz i sama, od razu poczuła się częścią grupy.</p>
-      <div class="stat rv" style="--i:3"><span class="big" data-count="90">90+</span><span>spotkań, które<br>przeprowadziłam</span></div>
-      <small class="note">Tekst przykładowy: podmienimy go na Twoją historię.</small>
+      <h1 class="rv">Cześć, jestem Esti. Miło, że tu jesteś!</h1>
+      <p class="rv" style="--i:1">To ja stoję za Varsovią. Wszystko zaczęło się od prostego pomysłu: stworzyć miejsce, w którym można poznawać nowych ludzi, spędzać czas inaczej i poczuć się częścią Warszawy.</p>
+      <p class="rv" style="--i:2">Sama wiem, jak trudno czasem nawiązywać nowe znajomości, szczególnie kiedy zaczynamy kolejny etap życia, zmieniamy miasto albo po prostu szukamy swojego miejsca.</p>
+      <p class="rv" style="--i:3">Dziś Varsovia to społeczność, którą tworzymy wspólnie – podczas klubów książki, rozmów, kreatywnych wieczorów, kolacji i spacerów.</p>
+      <p class="rv" style="--i:4">Zależy mi na tym, żeby każda osoba, nawet ta, która przychodzi pierwszy raz i zupełnie sama, mogła poczuć się u nas swobodnie.</p>
+      <div class="stat rv" style="--i:5"><span class="big" data-count="90">90+</span><span>spotkań, które zorganizowałam,<small>i jeszcze więcej historii, które za nimi stoją</small></span></div>
     </div>
   </div>
 </div>
@@ -571,28 +585,31 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
 <div class="band dark lonely">
   <div class="wrap">
     <div class="rv">
-      <h2>Dlaczego zapobieganie samotności</h2>
-      <p>W dużym mieście łatwo mieć wokół siebie tłum i nikogo, z kim można pogadać po pracy. Przeprowadzka, nowa praca, koniec studiów albo rozstanie to momenty, w których najłatwiej poczuć się samotnie.</p>
-      <p>Dlatego w Varsovii stawiamy na regularne spotkania w małych grupach. Wracasz, rozpoznajesz twarze, a z czasem znajomości przenoszą się poza nasze wydarzenia.</p>
-      <p class="found">Pracujemy też nad Fundacją Varsovia, która zajmie się zapobieganiem samotności.</p>
+      <h2>Dlaczego zapobieganie samotności?</h2>
+      <p>W dużym mieście łatwo być wśród ludzi, a jednocześnie czuć się samotnie.</p>
+      <p>Możemy codziennie mijać setki osób, pracować w dużych zespołach i mieć pełny kalendarz, a mimo to brakować nam bliskich relacji.</p>
+      <p>Przeprowadzka, nowa praca, zakończenie studiów czy zmiana otoczenia to momenty, w których szczególnie trudno zbudować swoją sieć znajomości.</p>
+      <p>Dlatego w Varsovii stawiamy na regularne spotkania w kameralnych grupach. Wracasz, rozpoznajesz znajome twarze, zaczynasz rozmawiać i stopniowo budujesz relacje, które mogą trwać dłużej niż jedno wydarzenie.</p>
+      <p class="found">Pracujemy również nad Fundacją Varsovia, której celem będzie przeciwdziałanie samotności i wspieranie budowania więzi społecznych.</p>
     </div>
     <ul class="pillars" data-stagger>
-      <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><div><b>Regularność</b>Kilka spotkań w każdym miesiącu, więc zawsze jest do czego wrócić.</div></li>
-      <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><div><b>Małe grupy</b>Kameralne grono, w którym łatwiej się odezwać i zapamiętać imiona.</div></li>
-      <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><div><b>Bez oceniania</b>Nie musisz być duszą towarzystwa. Wystarczy, że przyjdziesz.</div></li>
+      <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><div><b>Regularność</b>Spotykamy się kilka razy w miesiącu, więc zawsze znajdzie się okazja, żeby do nas wrócić.</div></li>
+      <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><div><b>Małe grupy</b>Kameralne grono ułatwia rozmowę, poznawanie się i zapamiętywanie imion.</div></li>
+      <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><div><b>Bez oceniania</b>Nie musisz być duszą towarzystwa ani mieć gotowego tematu do rozmowy. Wystarczy, że jesteś.</div></li>
     </ul>
   </div>
 </div>
 
 <div class="band">
   <div class="wrap">
-    <h2 class="rv">Varsovia w kadrze</h2>
+    <h2 class="rv">Tak wyglądają nasze spotkania</h2>
+    <p class="rv" style="margin-top:14px;font-size:1.1rem">Trochę rozmów, trochę śmiechu, nowe znajomości i dużo wspólnie spędzonego czasu. Zobacz, jak tworzymy Varsovię.</p>
     <div class="gal rv">
       <figure class="ph"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><figcaption class="cap">Zdjęcie ze spotkania</figcaption></figure>
       <figure class="ph"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><figcaption class="cap">Zdjęcie ze spotkania</figcaption></figure>
       <figure class="ph"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><figcaption class="cap">Zdjęcie ze spotkania</figcaption></figure>
     </div>
-    <div class="row"><a class="btn" href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Przyjdź na spotkanie</a><a class="btn alt" href="https://www.instagram.com/varsoviasociety/">Napisz do mnie na Instagramie</a></div>
+    <div class="row"><a class="btn" href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Dołącz do kolejnego spotkania</a><a class="btn alt" href="https://www.instagram.com/varsoviasociety/">Napisz do mnie na Instagramie</a></div>
   </div>
 </div>
 </section>
@@ -638,10 +655,10 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
   <svg class="bloom" style="width:260px;right:-100px;top:-110px;--r:20deg" viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>
   <div class="wrap">
     <div>
-      <h1 class="rv">Eventy dla firm i marek</h1>
-      <p class="rv" style="--i:1">To, co robimy w Varsovii, przenosimy do Twojego zespołu: kameralne spotkania, które pomagają odpocząć, lepiej się poznać i zadbać o dobrostan psychiczny.</p>
+      <h1 class="rv">Dobre relacje zaczynają się od spotkań. Także w pracy.</h1>
+      <p class="rv" style="--i:1">Przenosimy doświadczenie Varsovii do zespołów i marek. Organizujemy kameralne wydarzenia, które pomagają ludziom lepiej się poznać, oderwać od codziennych obowiązków i spędzić czas razem w wartościowy sposób.</p>
       <div class="proof rv" style="--i:2"><span class="big" data-count="90">90+</span><span>spotkań zorganizowanych w Warszawie</span></div>
-      <div class="row rv" style="--i:3"><a class="btn b2bmail" href="mailto:estera@varsoviasociety.com">Napisz o współpracy</a><a class="btn alt" href="#eventy">Zobacz nasze formaty</a></div>
+      <div class="row rv" style="--i:3"><a class="btn b2bmail" href="mailto:estera@varsoviasociety.com">Porozmawiajmy o współpracy</a><a class="btn alt" href="#eventy">Poznaj nasze formaty</a></div>
     </div>
     <div class="deck" aria-hidden="true">
       <div class="tk" style="--i:0"><svg viewBox="0 0 100 100"><use href="#fl"/></svg><b>Integracja zespołu</b><small>Slow Friending dla firm</small></div>
@@ -653,24 +670,23 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
 
 <div class="band" style="padding-top:0">
   <div class="wrap">
-    <h2 class="rv">Co możemy zrobić razem</h2>
+    <h2 class="rv">Co możemy zrobić razem?</h2>
     <div class="offers" data-stagger>
-      <article class="offer"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Integracje dla zespołów</h3><p>Spotkania w formacie Slow Friending, na których osoby z różnych działów naprawdę się poznają. Bez sztywnych gier integracyjnych.</p></article>
-      <article class="offer"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Rozmowy o dobrostanie</h3><p>Kameralne rozmowy o stresie, odpoczynku i relacjach w pracy, w atmosferze bez oceniania.</p></article>
-      <article class="offer"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Warsztaty kreatywne</h3><p>Wieczór, podczas którego zespół tworzy coś własnymi rękami, np. świąteczne kompozycje. Każdy zabiera swoją pracę.</p></article>
-      <article class="offer"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Wydarzenia z markami</h3><p>Wspólne eventy z markami i miejscami, które chcą poznać naszą społeczność, np. spotkanie w Twojej kawiarni albo z Twoim produktem.</p></article>
+      <article class="offer"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Integracje dla zespołów</h3><p>Spotkania w formule Slow Friending, podczas których osoby z różnych działów mają okazję lepiej się poznać. Bez sztywnych scenariuszy i typowych gier integracyjnych.</p></article>
+      <article class="offer"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Rozmowy o dobrostanie</h3><p>Kameralne spotkania o emocjach, stresie, odpoczynku i relacjach w pracy. Tworzymy przestrzeń do wymiany doświadczeń i rozmów bez oceniania.</p></article>
+      <article class="offer"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Warsztaty kreatywne</h3><p>Wspólny wieczór, podczas którego zespół tworzy coś własnymi rękami. Od sezonowych dekoracji po kreatywne projekty, które każdy zabiera ze sobą do domu.</p></article>
+      <article class="offer"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Wydarzenia z markami</h3><p>Wspólne wydarzenia z markami i miejscami, które chcą poznać naszą społeczność. Może to być spotkanie w Twojej kawiarni, księgarni albo wieczór z Twoim produktem.</p></article>
     </div>
-    <small class="note">Oferta B2B jest robocza, uzupełnimy ją razem.</small>
   </div>
 </div>
 
 <div class="band dark">
   <div class="wrap" style="display:block">
-    <h2 class="rv">Jak wygląda współpraca</h2>
+    <h2 class="rv">Jak wygląda współpraca?</h2>
     <ol class="steps" data-stagger>
-      <li><h3>Napisz, czego szukacie</h3><p>Liczba osób, termin, miejsce i to, co ma się wydarzyć.</p></li>
-      <li><h3>Dostajesz propozycję</h3><p>Dobieramy format do zespołu i przesyłamy wycenę.</p></li>
-      <li><h3>Przygotowujemy spotkanie</h3><p>Prowadzimy wydarzenie od początku do końca, a Wy po prostu przychodzicie.</p></li>
+      <li><h3>Opowiedz nam o swoich potrzebach</h3><p>Napisz, dla ilu osób planujesz wydarzenie, jaki masz termin i czego szukasz.</p></li>
+      <li><h3>Przygotujemy propozycję</h3><p>Dobierzemy format do Twojego zespołu, przedstawimy pomysł i wycenę.</p></li>
+      <li><h3>Zajmiemy się organizacją</h3><p>Przygotujemy i poprowadzimy spotkanie – od pierwszego pomysłu aż po jego realizację.</p></li>
     </ol>
   </div>
 </div>
@@ -679,11 +695,11 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
   <svg class="bloom" style="width:240px;left:-90px;bottom:-90px" viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>
   <div class="wrap">
     <div class="rv">
-      <h2>Porozmawiajmy o Waszym evencie</h2>
+      <h2>Porozmawiajmy o Waszym wydarzeniu</h2>
+      <p>Masz pomysł na integrację, warsztat lub spotkanie dla swojego zespołu? Napisz do nas. Chętnie stworzymy coś razem.</p>
       <p>W wiadomości napisz:</p>
       <ul class="brief">
-        <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>nazwę firmy i ile osób weźmie udział,</li>
-        <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>kiedy i gdzie chcecie się spotkać,</li>
+        <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>nazwę firmy i liczbę uczestników,</li>
         <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>czego szukacie: integracji, rozmowy czy warsztatu.</li>
       </ul>
     </div>
@@ -691,7 +707,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
       <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>
       <span>Współpraca</span>
       <a class="mail" href="mailto:estera@varsoviasociety.com">estera@<wbr>varsoviasociety.com</a>
-      <div class="row"><a class="btn b2bmail" href="mailto:estera@varsoviasociety.com">Napisz o współpracy</a><button class="btn alt copybtn" type="button">Kopiuj adres</button></div>
+      <div class="row"><a class="btn b2bmail" href="mailto:estera@varsoviasociety.com">Porozmawiajmy o współpracy</a><button class="btn alt copybtn" type="button">Kopiuj adres</button></div>
       <span class="copied" role="status" aria-live="polite"></span>
     </div>
   </div>
@@ -717,8 +733,9 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
   <div class="wrap">
     <div>
       <span class="soon rv" style="font-size:.95rem;padding:6px 14px;display:inline-block">wkrótce</span>
-      <h1 class="rv" style="margin-top:18px;--i:1">Sklep Varsovii ruszy już niedługo</h1>
-      <p class="rv" style="--i:2">Szykujemy pierwsze rzeczy z logo Varsovii. Obserwuj nas na Instagramie, żeby nie przegapić startu, i napisz, co chcesz w sklepie znaleźć.</p>
+      <h1 class="rv" style="margin-top:18px;--i:1">Trochę Varsovii na co dzień</h1>
+      <p class="rv" style="--i:2">Już wkrótce pojawią się pierwsze rzeczy z logo Varsovia Society. Małe przedmioty, które pozwolą zabrać ze sobą kawałek naszej społeczności.</p>
+      <p class="rv" style="--i:3;margin-top:12px">Obserwuj nas na Instagramie, żeby nie przegapić premiery. A jeśli masz pomysł, co powinno znaleźć się w naszym sklepie, koniecznie nam o tym napisz!</p>
       <div class="row rv" style="--i:3"><a class="btn" href="https://www.instagram.com/varsoviasociety/">Obserwuj @varsoviasociety</a></div>
     </div>
     <svg class="bag rv" viewBox="0 0 300 330" role="img" aria-label="Papierowa torba z kwiatem Varsovii">
@@ -729,7 +746,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
       <path d="M58 92 H242" stroke="#1C2A4F" stroke-width="3" opacity=".25"/>
       <path d="M115 92 C115 56 185 56 185 92" fill="none" stroke="#1C2A4F" stroke-width="9" stroke-linecap="round"/>
       <use href="#fl" x="95" y="132" width="110" height="110" style="color:#7AA2D2;--hole:#FAF8B4"/>
-      <text x="142" y="276" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-weight="800" font-size="22" letter-spacing="2" fill="#1C2A4F">VARSOVIA</text>
+      <text x="142" y="268" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-weight="800" font-size="22" letter-spacing="2" fill="#1C2A4F">VARSOVIA</text>
+      <text x="142" y="287" text-anchor="middle" font-family="Atkinson Hyperlegible Next, sans-serif" font-weight="800" font-size="10" letter-spacing="4" fill="#1C2A4F">SOCIETY</text>
       <g class="tag">
         <path d="M232 98 C240 120 250 132 262 140" fill="none" stroke="#1C2A4F" stroke-width="2"/>
         <rect x="236" y="136" width="58" height="32" rx="7" fill="#1C2A4F"/>
@@ -763,17 +781,58 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
   <svg class="bloom" style="width:240px;right:-80px;bottom:-80px" viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>
   <div class="wrap">
     <div>
-      <h1 class="rv">Skontaktuj się</h1>
-      <p class="rv" style="--i:1">Masz pytanie o spotkania albo chcesz zaproponować wydarzenie? Napisz do mnie, odpowiadam najszybciej, jak mogę. Szukasz eventu dla firmy? Zajrzyj do zakładki <a href="#wspolpraca">Współpraca</a>.</p>
+      <h1 class="rv">Masz pytanie? A może pomysł na coś wspólnego?</h1>
+      <p class="rv" style="--i:1">Chcesz dołączyć do spotkania, <a href="#wspolpraca">zaproponować współpracę</a> albo po prostu dowiedzieć się czegoś więcej o Varsovii?</p>
+      <p class="rv" style="--i:2;margin-top:12px">Napisz do mnie. Chętnie Cię poznam i odpowiem na Twoją wiadomość.</p>
       <div class="row rv" style="--i:2"><a class="btn alt" href="https://www.instagram.com/varsoviasociety/">Instagram</a><a class="btn alt" href="https://www.tiktok.com/@varsoviasociety">TikTok</a></div>
     </div>
     <div class="mailcard rv" style="--i:1">
       <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>
-      <span>Napisz maila</span>
+      <span>Napisz maila na:</span>
       <a class="mail" href="mailto:estera@varsoviasociety.com">estera@<wbr>varsoviasociety.com</a>
       <div class="row"><a class="btn" href="mailto:estera@varsoviasociety.com">Napisz wiadomość</a><button class="btn alt copybtn" type="button">Kopiuj adres</button></div>
       <span class="copied" role="status" aria-live="polite"></span>
     </div>
+  </div>
+</div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section data-view="faq" hidden>
+<style>
+:root{interpolate-size:allow-keywords}
+.faq .wrap{max-width:880px}
+.faq h1 + p{margin-top:18px;font-size:1.12rem}
+.qa{margin-top:36px}
+.qa details{border-top:2px solid var(--line)}
+.qa details:last-child{border-bottom:2px solid var(--line)}
+.qa summary{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:44px;padding:20px 0;font-weight:800;font-size:clamp(1.1rem,2vw,1.3rem);line-height:1.3;cursor:pointer;list-style:none}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary svg{flex:none;width:30px;height:30px;color:var(--butter);--hole:var(--bg);transition:rotate .7s var(--spring),scale .5s var(--spring)}
+.qa details[open] summary svg{rotate:144deg;scale:1.15}
+.qa summary:hover svg{rotate:36deg}
+.qa details::details-content{block-size:0;overflow:hidden;transition:block-size .5s var(--ease),content-visibility .5s allow-discrete}
+.qa details[open]::details-content{block-size:auto}
+.qa details p{padding:0 50px 22px 0;font-size:1.08rem}
+.faq-more{margin-top:32px;font-weight:700;font-size:1.1rem}
+</style>
+<div class="band faq">
+  <div class="wrap">
+    <h1 class="rv">Masz pytania?</h1>
+    <p class="rv" style="--i:1">Tu znajdziesz odpowiedzi na najważniejsze pytania o Varsovię i nasze spotkania.</p>
+    <div class="qa" data-stagger>
+      <details><summary>Czym jest Varsovia Society?<svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg></summary><p>To warszawska społeczność dla osób, które chcą poznawać nowych ludzi, próbować nowych rzeczy i poczuć się bardziej u siebie w Warszawie. Organizujemy kameralne spotkania, kluby rozmów, wieczory kreatywne, kolacje i spacery.</p></details>
+      <details><summary>Czy mogę przyjść sama albo sam?<svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg></summary><p>Jasne. Możesz przyjść solo albo z kimś bliskim. Zadbamy o atmosferę, w której łatwo poczuć się częścią grupy.</p></details>
+      <details><summary>Boję się, że się nie odnajdę. Co wtedy?<svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg></summary><p>Nie musisz być duszą towarzystwa ani mieć gotowego tematu do rozmowy. Wystarczy, że jesteś. Spotykamy się w kameralnych grupach, w których łatwiej zacząć rozmowę i się poznać.</p></details>
+      <details><summary>Jak zapisać się na spotkanie?<svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg></summary><p>Wybierz wydarzenie w zakładce <a href="#eventy">Spotkania</a> i zarezerwuj miejsce przez Lumę. Potwierdzenie i wszystkie szczegóły dostaniesz mailem. Wkrótce zapiszesz się też bezpośrednio na tej stronie.</p></details>
+      <details><summary>Ile kosztuje udział?<svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg></summary><p>Cena jest podana przy każdym wydarzeniu. Wkrótce ruszy <a href="#membership">Varsovia Society Membership</a>, które da Ci stałe 20% zniżki na wszystkie spotkania.</p></details>
+      <details><summary>Gdzie odbywają się spotkania?<svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg></summary><p>W różnych miejscach w Warszawie, na przykład w kawiarniach. Dokładny adres znajdziesz w opisie każdego wydarzenia.</p></details>
+      <details><summary>Czy mogę zrezygnować z udziału?<svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg></summary><p>Tak. Zasady rezygnacji i zwrotów znajdziesz w <a href="#regulamin">regulaminie</a>. Jeśli coś Ci wypadło, po prostu do nas napisz.</p></details>
+      <details><summary>Czy organizujecie spotkania dla firm?<svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg></summary><p>Tak. Przygotowujemy integracje, rozmowy o dobrostanie i warsztaty kreatywne dla zespołów. Więcej znajdziesz w zakładce <a href="#wspolpraca">Współpraca</a>.</p></details>
+      <details><summary>Jak być na bieżąco?<svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg></summary><p>Obserwuj nas na <a href="https://www.instagram.com/varsoviasociety/">Instagramie</a> i zaglądaj do <a href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">kalendarza na Lumie</a>, gdzie pojawiają się nowe terminy.</p></details>
+    </div>
+    <p class="faq-more rv">Nie ma tu Twojego pytania? Napisz do nas na <a href="mailto:estera@varsoviasociety.com">estera@varsoviasociety.com</a> albo na Instagramie.</p>
+    <small class="note">Odpowiedzi w FAQ są robocze: Esti, sprawdź, czy wszystko się zgadza.</small>
   </div>
 </div>
 </section>
@@ -878,9 +937,10 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
   <div class="wrap">
     <div class="brand">
       <a class="mark" href="#glowna" aria-label="Varsovia Society, strona główna"><span class="word">VARS<svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>VIA</span><span class="sub">SOCIETY</span></a>
-      <p style="margin-top:18px;max-width:36ch">Warszawska społeczność, która dba o dobrostan psychiczny. Kontakt: <a href="mailto:estera@varsoviasociety.com">estera@varsoviasociety.com</a></p>
+      <p style="margin-top:18px;max-width:36ch">Warszawska społeczność, która dba o dobrostan psychiczny.</p>
+      <p style="margin-top:12px">Kontakt:<br><a href="mailto:estera@varsoviasociety.com">estera@varsoviasociety.com</a></p>
     </div>
-    <div><b>Strona</b><ul><li><a href="#eventy">Eventy</a></li><li><a href="#membership">Membership</a></li><li><a href="#o-mnie">O mnie</a></li><li><a href="#wspolpraca">Współpraca</a></li><li><a href="#sklep">Sklep</a></li><li><a href="#kontakt">Kontakt</a></li><li><a href="#regulamin">Regulamin</a></li><li><a href="#prywatnosc">Polityka prywatności</a></li></ul></div>
+    <div><b>Strona</b><ul><li><a href="#eventy">Spotkania</a></li><li><a href="#o-mnie">O mnie</a></li><li><a href="#wspolpraca">Współpraca</a></li><li><a href="#membership">Membership</a></li><li><a href="#sklep">Sklep</a></li><li><a href="#kontakt">Kontakt</a></li><li><a href="#faq">FAQ</a></li><li><a href="#regulamin">Regulamin</a></li><li><a href="#prywatnosc">Polityka prywatności</a></li></ul></div>
     <div><b>Znajdziesz nas</b><ul><li><a href="https://www.instagram.com/varsoviasociety/">Instagram</a></li><li><a href="https://www.tiktok.com/@varsoviasociety">TikTok</a></li><li><a href="https://luma.com/calendar/cal-dckQ6LqQgrIitRF">Kalendarz na Lumie</a></li></ul></div>
     <p class="copy">© <span id="yr">2026</span> Varsovia Society</p>
   </div>
@@ -893,7 +953,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
   const views = [...document.querySelectorAll('[data-view]')];
   const nav = document.querySelector('.tabs');
   const tabs = [...nav.querySelectorAll('a[data-v]')];
-  const names = {glowna:'', eventy:'Eventy', membership:'Membership', 'o-mnie':'O mnie', wspolpraca:'Współpraca', sklep:'Sklep', kontakt:'Kontakt', regulamin:'Regulamin', prywatnosc:'Polityka prywatności'};
+  const names = {glowna:'', eventy:'Spotkania', membership:'Membership', faq:'FAQ', 'o-mnie':'O mnie', wspolpraca:'Współpraca', sklep:'Sklep', kontakt:'Kontakt', regulamin:'Regulamin', prywatnosc:'Polityka prywatności'};
   const current = () => { const h = decodeURIComponent((location.hash || '').slice(1)); return views.some(x => x.dataset.view === h) ? h : 'glowna'; };
 
   // Pastylka aktywnej zakładki przesuwa się między zakładkami
