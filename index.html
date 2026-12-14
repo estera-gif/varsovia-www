@@ -651,9 +651,13 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
 @media (max-width:700px){.offers{grid-template-columns:minmax(0,1fr)}}
 .offers.three{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media (max-width:900px){.offers.three{grid-template-columns:minmax(0,1fr)}}
-.brief{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
-.brief li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:12px;align-items:start;font-size:1.06rem}
-.brief svg{width:22px;height:22px;margin-top:3px;color:var(--butter);--hole:var(--bg)}
+.contact.b2bform .wrap{align-items:start}
+.b2bform .altmail{font-size:1rem}
+.b2bform .altmail a{font-weight:700;overflow-wrap:anywhere}
+.formcard{color-scheme:light;position:relative;padding:clamp(20px,3.4vw,36px) clamp(16px,3vw,34px) clamp(14px,2vw,22px);border-radius:26px;background:var(--butter);color:var(--navy)}
+.formcard iframe{display:block;width:100%;border:0;min-height:420px}
+.formcard .fb{margin:6px 0 0;font-size:.92rem;opacity:.8}
+.formcard .fb a{font-weight:700;color:inherit}
 </style>
 <div class="band b2b">
   <svg class="bloom" style="width:260px;right:-100px;top:-110px;--r:20deg" viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>
@@ -662,7 +666,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
       <h1 class="rv">Dobre relacje zaczynają się od spotkań. Także w pracy.</h1>
       <p class="rv" style="--i:1">Przenosimy doświadczenie Varsovii do zespołów i marek. Organizujemy kameralne wydarzenia, które pomagają ludziom lepiej się poznać, oderwać od codziennych obowiązków i spędzić czas razem w wartościowy sposób.</p>
       <div class="proof rv" style="--i:2"><span class="big" data-count="90">90+</span><span>spotkań zorganizowanych w Warszawie</span></div>
-      <div class="row rv" style="--i:3"><a class="btn b2bmail" href="mailto:estera@varsoviasociety.com">Porozmawiajmy o współpracy</a><a class="btn alt" href="#eventy">Poznaj nasze formaty</a></div>
+      <div class="row rv" style="--i:3"><a class="btn" href="#wspolpraca" data-goto="b2b-form">Porozmawiajmy o współpracy</a><a class="btn alt" href="#eventy">Poznaj nasze formaty</a></div>
     </div>
     <div class="deck" aria-hidden="true">
       <div class="tk" style="--i:0"><svg viewBox="0 0 100 100"><use href="#fl"/></svg><b>Integracja zespołu</b><small>Slow Friending dla firm</small></div>
@@ -695,24 +699,18 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
   </div>
 </div>
 
-<div class="band contact">
+<div class="band contact b2bform" id="b2b-form">
   <svg class="bloom" style="width:240px;left:-90px;bottom:-90px" viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>
   <div class="wrap">
-    <div class="rv">
+    <div class="lead rv">
       <h2>Porozmawiajmy o Waszym wydarzeniu</h2>
       <p>Masz pomysł na integrację, warsztat lub spotkanie dla swojego zespołu? Napisz do nas. Chętnie stworzymy coś razem.</p>
-      <p>W wiadomości napisz:</p>
-      <ul class="brief">
-        <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>nazwę firmy i liczbę uczestników,</li>
-        <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>czego szukacie: integracji, rozmowy czy warsztatu.</li>
-      </ul>
+      <p>Wypełnij krótki formularz, a odezwiemy się z propozycją.</p>
+      <p class="altmail">Wolisz maila? Napisz na <a class="b2bmail" href="mailto:estera@varsoviasociety.com">estera@<wbr>varsoviasociety.com</a></p>
     </div>
-    <div class="mailcard rv" style="--i:1">
-      <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg>
-      <span>Współpraca</span>
-      <a class="mail" href="mailto:estera@varsoviasociety.com">estera@<wbr>varsoviasociety.com</a>
-      <div class="row"><a class="btn b2bmail" href="mailto:estera@varsoviasociety.com">Porozmawiajmy o współpracy</a><button class="btn alt copybtn" type="button">Kopiuj adres</button></div>
-      <span class="copied" role="status" aria-live="polite"></span>
+    <div class="formcard rv" style="--i:1">
+      <iframe data-tally-src="https://tally.so/embed/EqPer4?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" loading="lazy" width="100%" height="900" title="Formularz współpracy z Varsovia Society"></iframe>
+      <p class="fb">Formularz się nie wyświetla? <a href="https://tally.so/r/EqPer4" target="_blank" rel="noopener">Otwórz go w nowej karcie</a></p>
     </div>
   </div>
 </div>
@@ -896,26 +894,29 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
     <ul>
       <li>Przy zapisie na wydarzenie: imię, adres e-mail, odpowiedzi na pytania w formularzu zapisu oraz informacje o płatności.</li>
       <li>Gdy do nas piszesz (mailem lub na Instagramie): dane, które nam przekażesz w wiadomości.</li>
+      <li>Gdy wypełniasz formularz współpracy: imię i nazwisko, nazwę firmy, adres e-mail, opcjonalnie numer telefonu oraz informacje o planowanym wydarzeniu.</li>
       <li>Na spotkaniach: Twój wizerunek, jeśli zgodzisz się na zdjęcia.</li>
     </ul>
     <h2>3. Po co i na jakiej podstawie</h2>
     <ul>
       <li>Organizacja wydarzenia, na które się zapisujesz: art. 6 ust. 1 lit. b RODO.</li>
       <li>Odpowiedzi na wiadomości i zaproszenia na kolejne wydarzenia: nasz prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO.</li>
+      <li>Odpowiedź na zapytanie o współpracę i przygotowanie oferty: działania przed zawarciem umowy, art. 6 ust. 1 lit. b RODO.</li>
       <li>Rozliczenia i księgowość: obowiązek prawny, art. 6 ust. 1 lit. c RODO.</li>
       <li>Publikacja zdjęć: Twoja zgoda, art. 6 ust. 1 lit. a RODO. Zgodę możesz w każdej chwili wycofać.</li>
     </ul>
     <h2>4. Komu przekazujemy dane</h2>
-    <p>Korzystamy z usług firm, które pomagają nam działać: Luma (zapisy na wydarzenia), Stripe (płatności przez Lumę), Google (poczta e-mail i czcionki na stronie), GitHub (hosting tej strony) i Meta (Instagram, gdy piszesz do nas tam). Część z nich ma siedzibę w USA. Dane trafiają tam na podstawie decyzji Komisji Europejskiej (EU-US Data Privacy Framework) lub standardowych klauzul umownych.</p>
+    <p>Korzystamy z usług firm, które pomagają nam działać: Luma (zapisy na wydarzenia), Stripe (płatności przez Lumę), Google (poczta e-mail i czcionki na stronie), Tally (formularz współpracy; firma z Belgii, dane przechowywane w UE), GitHub (hosting tej strony) i Meta (Instagram, gdy piszesz do nas tam). Część z nich ma siedzibę w USA. Dane trafiają tam na podstawie decyzji Komisji Europejskiej (EU-US Data Privacy Framework) lub standardowych klauzul umownych.</p>
     <h2>5. Jak długo przechowujemy dane</h2>
     <ul>
       <li>Dane z zapisu: do zakończenia wydarzenia i rozliczeń, a dokumenty księgowe przez 5 lat od końca roku podatkowego.</li>
       <li>Dane do zaproszeń na kolejne wydarzenia: do czasu, aż się z nich wypiszesz lub zgłosisz sprzeciw.</li>
+      <li>Dane z formularza współpracy: przez czas rozmów o współpracy, a jeśli do niej nie dojdzie, najdłużej rok od ostatniego kontaktu.</li>
     </ul>
     <h2>6. Twoje prawa</h2>
     <p>Masz prawo do dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia oraz sprzeciwu. Jeśli uważasz, że przetwarzamy dane niezgodnie z prawem, możesz złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych.</p>
     <h2>7. Pliki cookies</h2>
-    <p>Ta strona nie używa własnych plików cookies ani narzędzi analitycznych. Pamięta jedynie w Twojej przeglądarce wybrany motyw (jasny lub ciemny) i to, czy animacja powitalna została już pokazana. Lista wydarzeń pochodzi z Lumy, a okładki wydarzeń i czcionki wczytują się z serwerów Lumy i Google. Te firmy mogą zapisywać własne pliki według swoich polityk prywatności.</p>
+    <p>Ta strona nie używa własnych plików cookies ani narzędzi analitycznych. Pamięta jedynie w Twojej przeglądarce wybrany motyw (jasny lub ciemny) i to, czy animacja powitalna została już pokazana. Lista wydarzeń pochodzi z Lumy, a okładki wydarzeń i czcionki wczytują się z serwerów Lumy i Google. Formularz na zakładce Współpraca wczytuje się z serwerów Tally. Te firmy mogą zapisywać własne pliki według swoich polityk prywatności.</p>
     <h2>8. Zmiany</h2>
     <p>Gdy zmienimy politykę prywatności, opublikujemy nową wersję na tej stronie.</p>
   </article>
@@ -1000,8 +1001,22 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
     watched.forEach(el => io.observe(el));
   } else { watched.forEach(el => el.classList.add('in')); counters.forEach(countUp); }
 
+  // Formularz współpracy (Tally) wczytuje się dopiero na zakładce Współpraca
+  let tallyOn = false;
+  function loadTally(){
+    if (tallyOn) return;
+    tallyOn = true;
+    const direct = () => document.querySelectorAll('iframe[data-tally-src]:not([src])').forEach(f => { f.src = f.dataset.tallySrc; });
+    const sc = document.createElement('script');
+    sc.src = 'https://tally.so/widgets/embed.js';
+    sc.onload = () => { if (window.Tally) window.Tally.loadEmbeds(); else direct(); };
+    sc.onerror = direct;
+    document.head.appendChild(sc);
+  }
+
   function show(first){
     const v = current();
+    if (v === 'wspolpraca') loadTally();
     views.forEach(x => {
       const off = x.dataset.view !== v;
       if (off && !x.hidden && io) {
@@ -1030,6 +1045,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
   document.addEventListener('click', e => {
     const a = e.target.closest('a[href^="#"]');
     if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const goal = a.dataset.goto && document.getElementById(a.dataset.goto);
+    if (goal && !goal.closest('[hidden]')) { e.preventDefault(); goal.scrollIntoView({behavior: calm.matches ? 'auto' : 'smooth', block: 'start'}); return; }
     const v = a.getAttribute('href').slice(1);
     if (!views.some(x => x.dataset.view === v)) return;
     e.preventDefault();
