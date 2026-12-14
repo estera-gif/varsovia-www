@@ -651,7 +651,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
 @media (max-width:700px){.offers{grid-template-columns:minmax(0,1fr)}}
 .offers.three{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media (max-width:900px){.offers.three{grid-template-columns:minmax(0,1fr)}}
-.contact.b2bform .wrap{align-items:start}
+.contact.b2bform .wrap{grid-template-columns:minmax(0,1fr) minmax(0,700px);align-items:start}
+@media (max-width:1240px){.contact.b2bform .wrap{grid-template-columns:minmax(0,1fr)}.b2bform .lead{max-width:640px}.formcard{max-width:760px}}
 .b2bform .altmail{font-size:1rem}
 .b2bform .altmail a{font-weight:700;overflow-wrap:anywhere}
 .formcard{color-scheme:light;position:relative;padding:clamp(20px,3.4vw,36px) clamp(16px,3vw,34px) clamp(14px,2vw,22px);border-radius:26px;background:var(--butter);color:var(--navy)}
@@ -709,7 +710,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
       <p class="altmail">Wolisz maila? Napisz na <a class="b2bmail" href="mailto:estera@varsoviasociety.com">estera@<wbr>varsoviasociety.com</a></p>
     </div>
     <div class="formcard rv" style="--i:1">
-      <iframe data-tally-src="https://tally.so/embed/EqPer4?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" loading="lazy" width="100%" height="900" title="Formularz współpracy z Varsovia Society"></iframe>
+      <iframe data-tally-src="https://tally.so/embed/EqPer4?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" loading="lazy" width="100%" height="720" title="Formularz współpracy z Varsovia Society"></iframe>
       <p class="fb">Formularz się nie wyświetla? <a href="https://tally.so/r/EqPer4" target="_blank" rel="noopener">Otwórz go w nowej karcie</a></p>
     </div>
   </div>
