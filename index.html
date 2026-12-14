@@ -100,6 +100,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
 .tabs .pill{position:absolute;left:0;top:0;height:100%;width:var(--pw,0);translate:var(--px,0) 0;border-radius:999px;background:var(--btn);z-index:0;pointer-events:none;transition:translate .55s var(--spring),width .45s var(--ease)}
 .tabs.still .pill{transition:none}
 .soon{font-size:.72rem;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--butter);color:var(--navy)}
+.tabs .soon{position:absolute;top:0;right:4px;font-size:.56rem;line-height:1.25;letter-spacing:.02em;padding:0 5px;pointer-events:none;transition:background-color .3s,color .3s}
+.tabs a[aria-current=page] .soon{background:var(--btnink);color:var(--btn)}
 .top .cta{min-height:44px;padding:8px 20px}
 /* przełącznik dzień / noc: w dzień gałka to kwiat, w nocy płatki chowają się w księżyc, a na torze zapalają się gwiazdki */
 .mode{--trk:light-dark(#6690C4,#1C2A4F);flex:none;display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 4px 0 0;border:0;background:none;color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
@@ -146,7 +148,6 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
     <a href="#membership" data-v="membership">Membership <span class="soon">wkrótce</span></a>
     <a href="#sklep" data-v="sklep">Sklep <span class="soon">wkrótce</span></a>
     <a href="#kontakt" data-v="kontakt">Kontakt</a>
-    <a href="#faq" data-v="faq">FAQ</a>
   </nav>
   <button class="mode" id="mode" type="button" role="switch" aria-checked="false" aria-label="Tryb nocny">
     <span class="sw" aria-hidden="true">
