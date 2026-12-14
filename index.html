@@ -527,9 +527,10 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
 <div class="band" style="padding-top:0">
   <div class="wrap">
     <h2 class="rv">Co daje Membership?</h2>
-    <div class="offers" data-stagger>
+    <div class="offers three" data-stagger>
       <article class="offer"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Stałe 20% zniżki</h3><p>Na wszystkie wydarzenia Varsovii. Bez szukania kodów i czekania na specjalne okazje.</p></article>
       <article class="offer"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Prostsze zapisy</h3><p>Wkrótce zapiszesz się na wydarzenia bezpośrednio przez naszą stronę, a zniżka naliczy się automatycznie.</p></article>
+      <article class="offer"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><h3>Pierwszeństwo zapisów</h3><p>O nowych spotkaniach dowiesz się przed innymi i zarezerwujesz miejsce, zanim ruszą otwarte zapisy.</p></article>
     </div>
     <p class="rv" style="margin-top:24px;font-weight:700">Ceny i szczegóły Membership przedstawimy już wkrótce. Zostaw nam wiadomość, a damy Ci znać, kiedy ruszą zapisy.</p>
   </div>
@@ -648,6 +649,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
 .offer svg{width:52px;height:52px;color:#7AA2D2;--hole:var(--butter);margin-bottom:6px;transition:rotate .9s var(--spring),scale .6s var(--spring)}
 .offer:hover svg{rotate:72deg;scale:1.15}
 @media (max-width:700px){.offers{grid-template-columns:minmax(0,1fr)}}
+.offers.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:900px){.offers.three{grid-template-columns:minmax(0,1fr)}}
 .brief{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
 .brief li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:12px;align-items:start;font-size:1.06rem}
 .brief svg{width:22px;height:22px;margin-top:3px;color:var(--butter);--hole:var(--bg)}
