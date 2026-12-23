@@ -553,10 +553,9 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
 .js .arch:not(.in){clip-path:inset(100% 0 0 0)}
 .arch.in{animation:wipe 1.1s var(--ease) backwards}
 @keyframes wipe{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0)}}
-.arch svg{width:46%;transition:rotate 1s var(--spring)}
-.arch:hover svg{rotate:72deg}
-.arch.in svg{animation:bloom-in 1.2s var(--spring) .4s backwards}
-.arch figcaption{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);padding:6px 14px;border-radius:999px;background:var(--butter);color:var(--navy);font-weight:700;font-size:.9rem;white-space:nowrap}
+.arch img{position:absolute;max-width:none;width:156.8%;height:auto;left:-25.02%;top:-28.78%;transform-origin:48% 30%}
+.arch.in img{animation:settle 1.8s var(--ease) backwards}
+@keyframes settle{from{scale:1.08}}
 .me p{margin-top:18px;font-size:1.1rem}
 .me p + p{margin-top:12px}
 .stat{display:flex;align-items:baseline;gap:14px;margin-top:26px;padding:16px 22px;border-radius:22px;background:var(--butter);color:var(--navy);width:fit-content;max-width:100%}
@@ -568,7 +567,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--butter);outline-off
 </style>
 <div class="band">
   <div class="wrap me">
-    <figure class="arch" style="margin:0"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#fl"/></svg><figcaption>Your photo here</figcaption></figure>
+    <figure class="arch" style="margin:0"><img src="/img/E56EF3C1-FFB4-4EA3-A2A7-E649952BE126-labbet-app.jpeg" alt="Esti, founder of Varsovia Society" width="1717" height="2576" loading="lazy" decoding="async"></figure>
     <div>
       <h1 class="rv">Hi, I'm Esti. Glad you're here!</h1>
       <p class="rv" style="--i:1">I'm the person behind Varsovia. It all started with a simple idea: to create a place where you can meet new people, spend time differently and feel part of Warsaw.</p>
